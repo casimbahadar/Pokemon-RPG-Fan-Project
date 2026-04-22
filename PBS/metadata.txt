@@ -1,0 +1,344 @@
+# metadata.txt — Map metadata for Pokemon Gilded
+#
+# Format (Pokemon Essentials v21.1):
+#   [MAP_ID]
+#   Name          = Internal map name
+#   Outdoor       = true/false
+#   ShowArea      = true/false (show location name on enter)
+#   CanBicycle    = true/false
+#   AlwaysBicycle = true/false
+#   TeleportDestination = MapID,X,Y (heal point / Fly destination)
+#   HealingSpot   = MapID,X,Y
+#   Weather       = WeatherType,Chance (0–100)
+#   MapPosition   = MapX,MapY (position on regional map)
+#   DiveMap       = MapID (which map Dive leads to)
+#   DarkMap       = true/false (requires Flash)
+#   SafariMap     = true/false
+#   SnapEdges     = true/false
+#   BattleBack    = background filename
+#   WildBattleBGM = music filename
+#   TrainerBattleBGM = music filename
+#   WildVictoryBGM   = music filename
+#   TrainerVictoryBGM = music filename
+#   InMapBattleBGM = music filename
+
+# ─────────────────────────────────────────────────────────────────────────────
+# Surface maps
+# ─────────────────────────────────────────────────────────────────────────────
+
+[1]
+Name              = CalderHollow
+Outdoor           = true
+ShowArea          = true
+CanBicycle        = true
+TeleportDestination = 1,10,8
+HealingSpot       = 1,10,8
+MapPosition       = 1,1
+BattleBack        = surface_festival
+WildBattleBGM     = bgm_wild_surface
+TrainerBattleBGM  = bgm_trainer_surface
+WildVictoryBGM    = bgm_victory_wild
+TrainerVictoryBGM = bgm_victory_trainer
+
+[2]
+Name              = HollowPass
+Outdoor           = true
+ShowArea          = true
+CanBicycle        = true
+TeleportDestination = 1,10,8
+MapPosition       = 2,1
+Weather           = Rain,15
+BattleBack        = surface_highland
+WildBattleBGM     = bgm_wild_surface
+TrainerBattleBGM  = bgm_trainer_surface
+
+[3]
+Name              = TessaveilCrossing
+Outdoor           = true
+ShowArea          = true
+CanBicycle        = false
+TeleportDestination = 1,10,8
+MapPosition       = 3,1
+BattleBack        = surface_bridge
+DiveMap           = 18
+
+[4]
+Name              = Fernway
+Outdoor           = true
+ShowArea          = true
+CanBicycle        = true
+TeleportDestination = 5,8,10
+MapPosition       = 4,1
+BattleBack        = surface_forest
+WildBattleBGM     = bgm_wild_forest
+
+[5]
+Name              = Mercavell
+Outdoor           = true
+ShowArea          = true
+CanBicycle        = true
+TeleportDestination = 5,12,10
+HealingSpot       = 5,12,10
+MapPosition       = 5,1
+BattleBack        = surface_festival
+TrainerBattleBGM  = bgm_masque_brisca
+
+[6]
+Name              = TheCaul
+Outdoor           = true
+ShowArea          = true
+CanBicycle        = false
+TeleportDestination = 5,12,10
+MapPosition       = 5,2
+BattleBack        = ruins_surface
+WildBattleBGM     = bgm_wild_ghost
+
+[7]
+Name              = SaltwaterCliffs
+Outdoor           = true
+ShowArea          = true
+CanBicycle        = false
+TeleportDestination = 8,10,8
+MapPosition       = 6,1
+Weather           = Rain,25
+BattleBack        = surface_coastal
+
+[8]
+Name              = DrovenShelf
+Outdoor           = true
+ShowArea          = true
+CanBicycle        = true
+TeleportDestination = 8,10,8
+HealingSpot       = 8,10,8
+MapPosition       = 7,1
+BattleBack        = surface_cliff
+TrainerBattleBGM  = bgm_masque_halvris
+
+[9]
+Name              = TheVeiledRoad
+Outdoor           = true
+ShowArea          = true
+CanBicycle        = true
+TeleportDestination = 8,10,8
+MapPosition       = 8,1
+BattleBack        = surface_dusty
+
+[10]
+Name              = Allervast
+Outdoor           = true
+ShowArea          = true
+CanBicycle        = true
+TeleportDestination = 10,15,12
+HealingSpot       = 10,15,12
+MapPosition       = 9,1
+BattleBack        = surface_carnival
+TrainerBattleBGM  = bgm_masque_tovi
+InMapBattleBGM    = bgm_carnival_ambient
+
+[11]
+Name              = AllervastOutskirts
+Outdoor           = true
+ShowArea          = true
+CanBicycle        = false
+TeleportDestination = 10,15,12
+MapPosition       = 10,1
+BattleBack        = surface_industrial
+
+[12]
+Name              = AshveilPlateau
+Outdoor           = true
+ShowArea          = true
+CanBicycle        = false
+TeleportDestination = 10,15,12
+MapPosition       = 9,2
+Weather           = Fog,30
+BattleBack        = surface_highland
+
+[13]
+Name              = LakeGildmere
+Outdoor           = true
+ShowArea          = true
+CanBicycle        = true
+TeleportDestination = 13,12,10
+HealingSpot       = 13,12,10
+MapPosition       = 10,2
+BattleBack        = surface_lake
+TrainerBattleBGM  = bgm_masque_ashe
+DiveMap           = 21
+
+[14]
+Name              = Ferrenveil
+Outdoor           = true
+ShowArea          = true
+CanBicycle        = true
+TeleportDestination = 14,10,8
+HealingSpot       = 14,10,8
+MapPosition       = 11,2
+BattleBack        = surface_hotspring
+TrainerBattleBGM  = bgm_masque_sela
+
+[15]
+Name              = FerrenVeilHeights
+Outdoor           = true
+ShowArea          = true
+CanBicycle        = false
+TeleportDestination = 14,10,8
+MapPosition       = 12,2
+BattleBack        = surface_highland
+TrainerBattleBGM  = bgm_masque_maren
+
+[16]
+Name              = ThornspireVillage
+Outdoor           = true
+ShowArea          = true
+CanBicycle        = true
+TeleportDestination = 16,8,7
+HealingSpot       = 16,8,7
+MapPosition       = 13,2
+BattleBack        = surface_remote
+TrainerBattleBGM  = bgm_masque_callum
+
+[17]
+Name              = TheSummitReaches
+Outdoor           = true
+ShowArea          = true
+CanBicycle        = false
+TeleportDestination = 16,8,7
+MapPosition       = 14,2
+Weather           = Blizzard,40
+BattleBack        = surface_summit
+DiveMap           = 29
+
+# ─────────────────────────────────────────────────────────────────────────────
+# Underground maps
+# ─────────────────────────────────────────────────────────────────────────────
+
+[18]
+Name              = TheShallowVeil
+Outdoor           = false
+ShowArea          = true
+CanBicycle        = false
+TeleportDestination = 1,10,8
+MapPosition       = 3,3
+DarkMap           = false
+BattleBack        = cave_shallow
+WildBattleBGM     = bgm_wild_cave
+
+[19]
+Name              = UnderveilTransit
+Outdoor           = false
+ShowArea          = true
+CanBicycle        = false
+TeleportDestination = 1,10,8
+MapPosition       = 5,3
+BattleBack        = cave_mined
+
+[20]
+Name              = TheFungalGallery
+Outdoor           = false
+ShowArea          = true
+CanBicycle        = false
+TeleportDestination = 14,10,8
+MapPosition       = 6,3
+BattleBack        = cave_fungal
+WildBattleBGM     = bgm_wild_deep
+TrainerBattleBGM  = bgm_masque_verik
+
+[21]
+Name              = GildmereGrotto
+Outdoor           = false
+ShowArea          = true
+CanBicycle        = false
+TeleportDestination = 13,12,10
+MapPosition       = 7,3
+BattleBack        = cave_underwater
+
+[22]
+Name              = Deepmere
+Outdoor           = false
+ShowArea          = true
+CanBicycle        = false
+TeleportDestination = 22,8,8
+HealingSpot       = 22,8,8
+MapPosition       = 8,3
+BattleBack        = cave_town
+TrainerBattleBGM  = bgm_masque_dorlan
+
+[23]
+Name              = UnderveilDeep
+Outdoor           = false
+ShowArea          = true
+CanBicycle        = false
+TeleportDestination = 22,8,8
+MapPosition       = 9,3
+DarkMap           = false
+BattleBack        = cave_ancient
+WildBattleBGM     = bgm_wild_ancient
+
+[24]
+Name              = TheResonanceChamber
+Outdoor           = false
+ShowArea          = true
+CanBicycle        = false
+TeleportDestination = 22,8,8
+MapPosition       = 10,3
+BattleBack        = cave_resonance
+InMapBattleBGM    = bgm_resonance_ambient
+
+[25]
+Name              = TheFloodedPassages
+Outdoor           = false
+ShowArea          = true
+CanBicycle        = false
+TeleportDestination = 22,8,8
+MapPosition       = 11,3
+BattleBack        = cave_flooded
+
+[26]
+Name              = TheAscent
+Outdoor           = false
+ShowArea          = true
+CanBicycle        = false
+TeleportDestination = 22,8,8
+MapPosition       = 12,3
+BattleBack        = cave_vertical
+TrainerBattleBGM  = bgm_masque_cord
+
+[27]
+Name              = TheRootVeil
+Outdoor           = false
+ShowArea          = true
+CanBicycle        = false
+TeleportDestination = 1,10,8
+MapPosition       = 13,3
+BattleBack        = cave_rootveil
+WildBattleBGM     = bgm_wild_rootveil
+InMapBattleBGM    = bgm_rootveil_ambient
+
+[28]
+Name              = AncientThreshold
+Outdoor           = false
+ShowArea          = true
+CanBicycle        = false
+TeleportDestination = 22,8,8
+MapPosition       = 9,4
+BattleBack        = cave_ancient_deep
+
+[29]
+Name              = TheHollowWarren
+Outdoor           = false
+ShowArea          = true
+CanBicycle        = false
+TeleportDestination = 1,10,8
+MapPosition       = 13,4
+BattleBack        = cave_hollow
+
+[30]
+Name              = TrueUnderveilExtension
+Outdoor           = false
+ShowArea          = true
+CanBicycle        = false
+TeleportDestination = 1,10,8
+MapPosition       = 12,4
+BattleBack        = cave_rootveil
+InMapBattleBGM    = bgm_true_underveil

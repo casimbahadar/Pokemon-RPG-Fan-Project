@@ -1,0 +1,90 @@
+# ribbons.txt — Custom ribbons and marks for Pokemon Gilded
+#
+# Format (Pokemon Essentials v21.1):
+#   [INTERNAL_NAME]
+#   Name        = Display name
+#   Description = Shown in the ribbon viewer
+
+# ── Masque completion ribbons ──────────────────────────────────────────────────
+
+[MASQUERIBBON1]
+Name        = Brisca's Ribbon
+Description = Awarded for earning the Stage Lantern Seal from Masque Leader Brisca in Mercavell.
+
+[MASQUERIBBON2]
+Name        = Halvris's Ribbon
+Description = Awarded for earning the Cavern Echo Seal from Masque Leader Halvris in Droven Shelf.
+
+[MASQUERIBBON3]
+Name        = Tovi's Ribbon
+Description = Awarded for earning the Blank Stage Seal from Masque Leader Tovi in Allervast.
+
+[MASQUERIBBON4]
+Name        = Ashe's Ribbon
+Description = Awarded for earning the Pollen Veil Seal from Masque Leader Ashe at Lake Gildmere.
+
+[MASQUERIBBON5]
+Name        = Sela's Ribbon
+Description = Awarded for earning the Boiling Springs Seal from Masque Leader Sela in Ferrenveil.
+
+[MASQUERIBBON6]
+Name        = Brennu's Ribbon
+Description = Awarded for earning the Forge Vent Seal from Masque Leader Brennu in Ferrenveil.
+
+[MASQUERIBBON7]
+Name        = Maren's Ribbon
+Description = Awarded for earning the Deep Seam Seal from Masque Leader Maren at Ferrenveil Heights.
+
+[MASQUERIBBON8]
+Name        = Callum's Ribbon
+Description = Awarded for earning the Static Field Seal from Masque Leader Callum in Thornspire Village.
+
+[MASQUERIBBON9]
+Name        = Verik's Ribbon
+Description = Awarded for earning the Spore Bloom Seal from Masque Leader Verik in the Fungal Gallery.
+
+[MASQUERIBBON10]
+Name        = Dorlan's Ribbon
+Description = Awarded for earning the Arena Stone Seal from Masque Leader Dorlan in Deepmere.
+
+[MASQUERIBBON11]
+Name        = Orret's Ribbon
+Description = Awarded for earning the Mask Archive Seal from Masque Leader Orret at Tessaveil Crossing.
+
+[MASQUERIBBON12]
+Name        = Cord's Ribbon
+Description = Awarded for earning the Shrine Light Seal from Masque Leader Cord at the Ascent.
+
+# ── Story milestone ribbons ────────────────────────────────────────────────────
+
+[ROOTVEILRIBBON]
+Name        = Root Veil Ribbon
+Description = Awarded to the Pokemon that fought alongside their trainer at the Root Vein. The node grid held.
+
+[UNVEILEDRIBBON]
+Name        = Unveiled Ribbon
+Description = Awarded after completing the Unveiled Circuit. All 18 types acknowledged. The grid remembered.
+
+# ── Collection ribbons ─────────────────────────────────────────────────────────
+
+[VEILARCHIVERIBBON]
+Name        = Veil Archive Ribbon
+Description = Awarded to a Pokemon that has had its Veil Form fully documented in the Veil Archive.
+
+[CARNIVALFORMRIBBON]
+Name        = Carnival Form Ribbon
+Description = Awarded to a Pokemon that achieved a Carnival Form through Gilded mineral resonance.
+
+[ANCIENTFORMRIBBON]
+Name        = Ancient Form Ribbon
+Description = Awarded to a Pokemon whose Ancient Form was restored in the Ancient Threshold.
+
+# ── Post-game ribbons ──────────────────────────────────────────────────────────
+
+[RESONANCEHALLRIBBON]
+Name        = Resonance Hall Ribbon
+Description = Awarded for reaching the top of the Resonance Hall. The field effect shifted three times before you won.
+
+[MIRRORCOLLECTIONRIBBON]
+Name        = Mirror Ribbon
+Description = Awarded after completing the Mirror Collection. Gildveil arrived. The old civilization saw you.

@@ -1,0 +1,58 @@
+# connections.txt — Map exit connections for Pokemon Gilded
+#
+# Format (Pokemon Essentials v21.1):
+#   MapA,EdgeA,MapB,EdgeB[,OffsetA[,OffsetB]]
+#
+# Edge codes: N (north), S (south), E (east), W (west)
+# Maps are referenced by their numeric ID (matching townmap.txt).
+# Offsets shift the connection point along the edge (in tiles).
+#
+# Surface path: 001→002→003→004→005→006 (branch)
+#                                 ↓
+#                              007→008→009→010→013→014→015→016→017
+#                                             ↓
+#                                         011 (branch, east)
+#                                         012 (branch, north)
+#
+# Underground path: 003↓018→019→020→021(branch from 013)
+#                               ↓
+#                            022→023→024→025→026→027
+#                               028 (branch from 023)
+#                               029→030 (post-game, from 027)
+
+# ── Surface connections ───────────────────────────────────────────────────────
+001,N,002,S          # Calder Hollow → Hollow Pass
+002,N,003,S          # Hollow Pass → Tessaveil Crossing
+003,E,004,W          # Tessaveil Crossing → Fernway
+004,E,005,W          # Fernway → Mercavell
+005,E,006,W          # Mercavell → The Caul (east branch)
+005,N,007,S          # Mercavell → Saltwater Cliffs (north branch)
+007,N,008,S          # Saltwater Cliffs → Droven Shelf
+008,E,009,W          # Droven Shelf → The Veiled Road
+009,E,010,W          # The Veiled Road → Allervast
+010,E,011,W          # Allervast → Allervast Outskirts (east branch)
+010,N,012,S          # Allervast → Ashveil Plateau (north branch)
+010,S,013,N          # Allervast → Lake Gildmere
+013,E,014,W          # Lake Gildmere → Ferrenveil
+014,N,015,S          # Ferrenveil → Ferrenveil Heights
+015,E,016,W          # Ferrenveil Heights → Thornspire Village
+016,N,017,S          # Thornspire Village → The Summit Reaches
+
+# ── Underground connections ───────────────────────────────────────────────────
+003,D,018,U          # Tessaveil Crossing → Shallow Veil (descent)
+018,S,019,N          # Shallow Veil → Underveil Transit
+019,S,020,N          # Underveil Transit → Fungal Gallery
+013,D,021,U          # Lake Gildmere → Gildmere Grotto (dive point)
+020,E,022,W          # Fungal Gallery → Deepmere
+022,S,023,N          # Deepmere → Underveil Deep
+023,S,024,N          # Underveil Deep → Resonance Chamber
+023,E,028,W          # Underveil Deep → Ancient Threshold (hidden branch)
+024,E,025,W          # Resonance Chamber → Flooded Passages
+025,E,026,W          # Flooded Passages → The Ascent
+014,D,025,U          # Ferrenveil → Flooded Passages (alternate descent)
+026,S,027,N          # The Ascent → The Root Veil
+
+# ── Post-game connections (locked until Unveiled Circuit complete) ─────────────
+027,S,029,N          # Root Veil → The Hollow Warren (post-game)
+017,D,029,U          # Summit Reaches → Hollow Warren top entrance (post-game)
+029,S,030,N          # Hollow Warren → True Underveil Extension (post-game)

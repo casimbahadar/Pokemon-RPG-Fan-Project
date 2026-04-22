@@ -1,0 +1,42 @@
+# tm.txt — TM and HM compatibility list for Pokemon Gilded
+#
+# Format (Pokemon Essentials v21.1):
+#   TM/HM move internal name, then comma-separated list of Pokemon
+#   that can learn it (by internal name).
+#
+# Standard TMs/HMs are inherited from PE base. Only the custom moves
+# added by this project need entries here. Add all learners for each.
+
+# Custom TMs (added to the TM pool; TM numbers assigned in game)
+
+# TM101 — Carnival Flare
+# Learnable by: Fire-type Fakemon and any Carnival-adjacent species
+CARNIVALFLARE,LAVELL,SCARLAVEL,VELANTRIX,MASQUELL,MASQUEVAULT,LANTERNOX,HEATMOR,ARCANINE,NINETALES
+
+# TM102 — Deep Echo
+# Learnable by: cave-native and Rock/Dark species
+DEEPECHO,SPELUNK,DELVERANG,STONEBIND,SHALEKIT,GEODUDE,GOLEM,ZUBAT,GOLBAT,CROBAT,NOIBAT,NOIVERN
+
+# TM103 — Ancient Stamp
+# Learnable by: Ground-type and Rock-type species with ancient/heavy theme
+ANCIENTSTAMP,GROTTKIN,GROTTULA,GROTHANE,STONEBIND,VAULTBORN,GEODUDE,GOLEM,ONIX,STEELIX,SANDSHREW,SANDSLASH,CUBONE,MAROWAK,RHYHORN,RHYDON,RHYPERIOR,DONPHAN,GOLURK
+
+# TM104 — Mycel Thread
+# Learnable by: Grass-type and Ghost-type Fakemon
+MYCELTHREAD,MYCELORN,BRACKENFERN,TANGELA,TANGROWTH,ROSELIA,ROSERADE,MISDREAVUS,MISMAGIUS
+
+# TM105 — Veil Seep
+# Learnable by: Ghost-type and Water-type species
+VEILSEEP,MIREWEFT,VEILWEFT,CAUDALWEFT,GENGAR,MISDREAVUS,MISMAGIUS,HAUNTER,GASTLY,LITWICK,LAMPENT,CHANDELURE,SPIRITOMB
+
+# TM106 — Gilded Burst
+# Learnable by: Fairy-type and species that appear near Allervast
+GILDEDBURST,VELANTRIX,MASQUEVAULT,TOGEKISS,CLEFABLE,SYLVEON,GARDEVOIR,SNUBBULL,GRANBULL,AUDINO
+
+# TM107 — Node Vault
+# Learnable by: Steel-type and ancient-adjacent species
+NODEVAULT,RESOMASK,KEYSTAVE,METAGROSS,LUCARIO,SCIZOR,EMPOLEON,STEELIX,AGGRON,BRONZONG
+
+# TM108 — Vault Smash
+# Learnable by: Fighting-type and Ground-type heavy hitters
+VAULTSMASH,GROTHANE,BRIDGECREST,MACHAMP,HARIYAMA,CONKELDURR,GOLURK,RHYPERIOR,RAMPARDOS,AGGRON

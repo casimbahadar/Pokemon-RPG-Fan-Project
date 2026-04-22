@@ -1,0 +1,273 @@
+# encounters.txt — Wild Pokemon encounter tables for Pokemon Gilded
+#
+# Format (Pokemon Essentials v21.1):
+#   ###### (6-digit map ID)
+#   EncounterType
+#   Chance%,PokemonName,MinLevel,MaxLevel
+#
+# Encounter types: Land, LandMorning, LandDay, LandNight, Cave, Water,
+#                  OldRod, GoodRod, SuperRod, RockSmash, Headbutt, etc.
+#
+# Notes:
+# - Veil Form Pokemon are listed with their _VEIL internal name.
+# - Only representative tables are fully written here; remaining maps
+#   follow the same pattern.
+# - Encounter rates should total 100% per type per map.
+
+# ════════════════════════════════════════════════
+# 002 — Hollow Pass (first route)
+# ════════════════════════════════════════════════
+###### 002
+Land
+  20,HOLLOWREN,3,6
+  20,SHALEKIT,3,5
+  15,BRACKENFERN,4,6
+  15,SPELUNK,3,5
+  10,GILDPAW,4,6
+  10,MASQUELL,4,7
+  5,SNUBBULL,4,6
+  5,JIGGLYPUFF,3,5
+
+LandMorning
+  30,HOLLOWREN,3,6
+  20,BRACKENFERN,4,6
+  15,GILDPAW,4,6
+  15,MASQUELL,4,7
+  10,SNUBBULL,4,6
+  10,SHALEKIT,3,5
+
+LandNight
+  30,SPELUNK,3,6
+  20,HOLLOWREN,3,6
+  15,MISDREAVUS,4,7
+  15,GENGAR,6,8
+  10,SHALEKIT,3,5
+  10,GROTTKIN,4,6
+
+# ════════════════════════════════════════════════
+# 004 — Fernway (forest route)
+# ════════════════════════════════════════════════
+###### 004
+Land
+  20,BRACKENFERN,7,10
+  20,MASQUELL,7,11
+  15,RIBBONWING,8,11
+  15,GILDPAW,7,10
+  10,TANGELA,8,11
+  10,SNUBBULL,7,10
+  5,JIGGLYPUFF,7,9
+  5,ROSELIA,8,11
+
+LandNight
+  30,MISDREAVUS,7,10
+  20,MASQUELL,7,11
+  15,HOLLOWREN,7,10
+  15,BRACKENFERN,7,10
+  10,GENGAR,8,11
+  10,RIBBONWING,8,11
+
+# ════════════════════════════════════════════════
+# 006 — The Caul (haunted ruins, east of Mercavell)
+# ════════════════════════════════════════════════
+###### 006
+Land
+  25,MISDREAVUS,10,14
+  20,GENGAR,10,14
+  20,VAULTBORN,11,14
+  15,SPIRITOMB,12,15
+  10,LANTERNOX,11,14
+  10,DUSKULL,10,13
+
+LandNight
+  35,MISDREAVUS,10,14
+  25,GENGAR,12,15
+  20,SPIRITOMB,13,16
+  10,LANTERNOX,12,15
+  10,VAULTBORN,12,15
+
+# ════════════════════════════════════════════════
+# 007 — Saltwater Cliffs (coastal route)
+# ════════════════════════════════════════════════
+###### 007
+Land
+  20,SALTFIN,9,13
+  20,HOLLOWREN,9,12
+  15,RIBBONWING,10,13
+  15,WINGULL,9,12
+  10,SHALEKIT,9,12
+  10,TENTACOOL,9,12
+  5,CRESTMOTH,11,14
+  5,CORALMANE,11,14
+
+Water
+  35,SALTFIN,9,13
+  30,TENTACOOL,9,12
+  20,CORALMANE,11,14
+  10,TENTACRUEL,13,16
+  5,LAPRAS,12,15
+
+OldRod
+  60,TENTACOOL,5,10
+  30,SALTFIN,6,10
+  10,GOLDEEN,5,10
+
+GoodRod
+  40,GOLDEEN,10,15
+  35,CORALMANE,12,16
+  25,SEAKING,14,18
+
+# ════════════════════════════════════════════════
+# 012 — Ashveil Plateau (highlands, weather-affected)
+# ════════════════════════════════════════════════
+###### 012
+Land
+  20,SNEASEL,18,23
+  15,SNORUNT,18,22
+  15,MISDREAVUS,19,23
+  10,GLALIE,20,24
+  10,SWABLU,19,23
+  10,BRACKENFERN,18,22
+  10,ALTARIA,21,25
+  5,ABSOL,20,25
+  5,CRESTMOTH,20,24
+
+LandMorning
+  30,SWABLU,18,23
+  25,ALTARIA,20,25
+  20,BRACKENFERN,18,22
+  15,SNEASEL,18,23
+  10,ABSOL,20,25
+
+LandNight
+  35,SNEASEL,18,23
+  25,MISDREAVUS,19,23
+  20,ABSOL,20,25
+  10,SNORUNT,18,22
+  10,GENGAR,21,25
+
+# ════════════════════════════════════════════════
+# 013 — Lake Gildmere (lake district)
+# ════════════════════════════════════════════════
+###### 013
+Land
+  25,BRACKENFERN,20,25
+  20,MYCELORN,20,24
+  20,TANGELA,20,24
+  15,GLINTAIL,21,25
+  10,ROSERADE,22,26
+  10,COTTONEE,20,24
+
+Water
+  35,GLINTAIL,20,25
+  25,GOLDUCK,21,26
+  20,CORSOLA,20,25
+  15,LUMINEON,21,25
+  5,LAPRAS,22,27
+
+GoodRod
+  40,GOLDUCK,20,26
+  30,GLINTAIL,21,26
+  20,SEAKING,22,27
+  10,GYARADOS,24,28
+
+SuperRod
+  40,GYARADOS,25,30
+  30,GLINTAIL,25,30
+  20,LAPRAS,26,31
+  10,DRAGONAIR,27,32
+
+# ════════════════════════════════════════════════
+# 017 — The Summit Reaches (extreme weather, ultra-rare)
+# ════════════════════════════════════════════════
+###### 017
+Land
+  20,CRESTMOTH,35,42
+  15,SNEASEL,35,40
+  15,GLALIE,36,42
+  10,ABSOL,36,42
+  10,ALTARIA,35,41
+  10,SWABLU,35,40
+  5,FROSLASS,38,43
+  5,BRIDGECREST,38,43
+  5,WEAVILE,38,44
+  5,NOIVERN,39,44
+
+LandMorning
+  25,CRESTMOTH,35,42
+  20,ALTARIA,35,41
+  20,SWABLU,35,40
+  15,BRIDGECREST,38,43
+  10,ABSOL,36,42
+  10,FROSLASS,38,43
+
+LandNight
+  30,NOIVERN,39,44
+  25,WEAVILE,38,44
+  20,ABSOL,36,42
+  15,FROSLASS,38,43
+  10,SNEASEL,35,40
+
+# ════════════════════════════════════════════════
+# 018 — The Shallow Veil (first cave)
+# ════════════════════════════════════════════════
+###### 018
+Cave
+  25,SPELUNK,8,12
+  20,GROTTKIN,8,12
+  20,ZUBAT,8,11
+  15,DRILBUR,9,12
+  10,MISDREAVUS,9,13
+  5,STONEBIND,10,13
+  5,SPELUNK_VEIL,9,13
+
+# ════════════════════════════════════════════════
+# 020 — The Fungal Gallery (bioluminescent cave art)
+# ════════════════════════════════════════════════
+###### 020
+Cave
+  25,MYCELORN,22,28
+  20,CAVECRAWL,22,27
+  20,DEEPCRAWL,23,28
+  15,MASQUELL_VEIL,22,27
+  10,STONEBIND,23,28
+  5,RESOMASK,25,30
+  5,DEEPFOLD,24,29
+
+# ════════════════════════════════════════════════
+# 023 — Underveil Deep (ancient city)
+# ════════════════════════════════════════════════
+###### 023
+Cave
+  20,RESOMASK,30,38
+  20,DEEPFOLD,30,37
+  15,VAULTBORN,31,38
+  15,STONEBIND,30,37
+  10,ARCHIVEX,32,38
+  10,KEYSTAVE,31,38
+  5,GILDSHARD,33,40
+  5,VEINROOT,32,39
+
+# ════════════════════════════════════════════════
+# 028 — Ancient Threshold (Ancient Forms only)
+# ════════════════════════════════════════════════
+###### 028
+Cave
+  30,ALAKAZAM,38,45
+  25,GENGAR,38,45
+  20,ARCANINE,38,45
+  15,RAICHU,38,44
+  10,DRAGONITE,40,47
+
+# ════════════════════════════════════════════════
+# 030 — True Underveil Extension (post-game)
+# ════════════════════════════════════════════════
+###### 030
+Cave
+  20,GILDSHARD,60,70
+  20,RESOMASK,60,68
+  15,VEINROOT,62,70
+  15,DEEPFOLD,60,68
+  10,ROOTLING,62,70
+  10,VAULTBORN,60,67
+  5,ARCHIVEX,63,70
+  5,KEYSTAVE,62,70
