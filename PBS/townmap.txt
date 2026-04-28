@@ -1,0 +1,231 @@
+# townmap.txt — All 30 Sornfall locations registered on the Town Map
+#
+# Format (Pokemon Essentials v21.1):
+#   [MAP_ID]
+#   Name        = Display name on Town Map
+#   Metadata    = Map metadata ID (must match an entry in metadata.txt)
+#   X,Y         = Pixel position on the Town Map image
+#   Size        = small/medium/large (dot size)
+#   Description = Tooltip text
+#
+# Surface maps:  001–017
+# Underground:   018–030
+# Post-game:     028–030 (hidden until unlocked)
+
+# ═════════════════════════════════════════════════════════════════════════════
+# SURFACE AREAS
+# ═════════════════════════════════════════════════════════════════════════════
+
+[001]
+Name        = Calder Hollow
+Metadata    = 1
+X,Y         = 120,80
+Size        = medium
+Description = A quiet highland town at the foot of the Sornfall trail.
+
+[002]
+Name        = Hollow Pass
+Metadata    = 2
+X,Y         = 140,65
+Size        = small
+Description = A windy mountain pass. Carnival chalk marks every signpost.
+
+[003]
+Name        = Tessaveil Crossing
+Metadata    = 3
+X,Y         = 160,70
+Size        = small
+Description = A stone bridge over the first Underveil entrance.
+
+[004]
+Name        = Fernway
+Metadata    = 4
+X,Y         = 185,60
+Size        = small
+Description = A forest path. Carnival performers pass through regularly.
+
+[005]
+Name        = Mercavell
+Metadata    = 5
+X,Y         = 210,55
+Size        = medium
+Description = The first Carnival town. Stage Lantern arena.
+
+[006]
+Name        = The Caul
+Metadata    = 6
+X,Y         = 230,48
+Size        = small
+Description = Ruins east of Mercavell. Old festival history lingers here.
+
+[007]
+Name        = Saltwater Cliffs
+Metadata    = 7
+X,Y         = 250,50
+Size        = small
+Description = A coastal route. A Carnival sea vessel is docked at the base.
+
+[008]
+Name        = Droven Shelf
+Metadata    = 8
+X,Y         = 275,60
+Size        = medium
+Description = A cliff town, half underground. Home to Ost's archive.
+
+[009]
+Name        = The Veiled Road
+Metadata    = 9
+X,Y         = 300,70
+Size        = small
+Description = A long route with a Carnival camp at its midpoint.
+
+[010]
+Name        = Allervast
+Metadata    = 10
+X,Y         = 330,80
+Size        = large
+Description = The Carnival's base city. The gilded fountain is at its centre.
+
+[011]
+Name        = Allervast Outskirts
+Metadata    = 11
+X,Y         = 355,80
+Size        = small
+Description = An industrial area east of Allervast. Access restricted.
+
+[012]
+Name        = Ashveil Plateau
+Metadata    = 12
+X,Y         = 315,55
+Size        = small
+Description = Highlands above Allervast. The Ashveil shrine complex is here.
+
+[013]
+Name        = Lake Gildmere
+Metadata    = 13
+X,Y         = 340,100
+Size        = medium
+Description = A large lake with golden-tinted water. Ashe's research station.
+
+[014]
+Name        = Ferrenveil
+Metadata    = 14
+X,Y         = 370,110
+Size        = medium
+Description = A hot-spring town. The Veil Rift is visible from the square.
+
+[015]
+Name        = Ferrenveil Heights
+Metadata    = 15
+X,Y         = 385,95
+Size        = small
+Description = A mountain path above Ferrenveil. Maren's old mine station.
+
+[016]
+Name        = Thornspire Village
+Metadata    = 16
+X,Y         = 410,85
+Size        = small
+Description = A remote isolationist village. Holds ancient civilization records.
+
+[017]
+Name        = The Summit Reaches
+Metadata    = 17
+X,Y         = 430,60
+Size        = small
+Description = The highest point in Sornfall. Extreme weather. Ultra-rare Pokemon.
+
+# ═════════════════════════════════════════════════════════════════════════════
+# UNDERGROUND AREAS (shown on separate Underveil map overlay)
+# ═════════════════════════════════════════════════════════════════════════════
+
+[018]
+Name        = The Shallow Veil
+Metadata    = 18
+X,Y         = 160,120
+Size        = small
+Description = The first cave network. Bioluminescent life is dim here.
+
+[019]
+Name        = Underveil Transit
+Metadata    = 19
+X,Y         = 200,140
+Size        = small
+Description = A mine-scarred tunnel. Carnival equipment lines the walls.
+
+[020]
+Name        = The Fungal Gallery
+Metadata    = 20
+X,Y         = 240,160
+Size        = medium
+Description = Ancient murals preserved in bioluminescent fungal growth.
+
+[021]
+Name        = Gildmere Grotto
+Metadata    = 21
+X,Y         = 260,175
+Size        = small
+Description = An underwater cavern below Lake Gildmere.
+
+[022]
+Name        = Deepmere
+Metadata    = 22
+X,Y         = 300,185
+Size        = medium
+Description = A hidden community that retreated underground generations ago.
+
+[023]
+Name        = Underveil Deep
+Metadata    = 23
+X,Y         = 330,200
+Size        = large
+Description = The ruins of the ancient civilization that built the node grid.
+
+[024]
+Name        = The Resonance Chamber
+Metadata    = 24
+X,Y         = 345,215
+Size        = medium
+Description = The heart of the ancient city. Eighteen empty mask niches line the walls.
+
+[025]
+Name        = The Flooded Passages
+Metadata    = 25
+X,Y         = 365,225
+Size        = small
+Description = An underground waterway. The water glows faintly gold.
+
+[026]
+Name        = The Ascent
+Metadata    = 26
+X,Y         = 400,210
+Size        = medium
+Description = A vertical dungeon descending from surface to the Root Veil.
+
+[027]
+Name        = The Root Veil
+Metadata    = 27
+X,Y         = 415,240
+Size        = medium
+Description = The Root Vein — the anchor point of the entire node grid.
+
+[028]
+Name        = Ancient Threshold
+Metadata    = 28
+X,Y         = 345,230
+Size        = small
+Description = A hidden wing of Underveil Deep. Ancient Form Pokemon only.
+
+[029]
+Name        = The Hollow Warren
+Metadata    = 29
+X,Y         = 440,260
+Size        = medium
+Description = The Hollow Warden's domain, deep below the Summit Reaches.
+
+[030]
+Name        = True Underveil Extension
+Metadata    = 30
+X,Y         = 425,275
+Size        = large
+Description = Five floors below the Root Veil. The ancient story ends here.

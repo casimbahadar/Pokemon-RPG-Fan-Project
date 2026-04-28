@@ -1,0 +1,58 @@
+# abilities.txt — Custom Abilities for Pokemon Gilded
+#
+# Format (Pokemon Essentials v21.1):
+#   [INTERNAL_NAME]
+#   Name = Display Name
+#   Description = Flavour text shown in battle/Pokedex
+#
+# These abilities are referenced by pokemon.txt and the plugin scripts.
+# Standard PE abilities are inherited from the base game — only custom
+# additions are listed here.
+
+[MASKRESONANCE]
+Name = Mask Resonance
+Description = Fire and Fairy moves gain +10 BP when the user holds any Mask item.
+
+[CAVEDEPTH]
+Name = Cave Depth
+Description = This Pokemon ignores all terrain effects and gains +1 Defense while any terrain is active.
+
+[UNDERCURRENT]
+Name = Undercurrent
+Description = Pokemon that make contact with this Pokemon lose 1/8 of their max HP.
+
+[VEILPULSE]
+Name = Veil Pulse
+Description = In Shallow or Deep Underveil zones, Sp. Atk and Sp. Def rise by one stage at the start of battle.
+
+[GILDEDSKIN]
+Name = Gilded Skin
+Description = Incoming damage is halved while Gilded Ground terrain is active.
+
+[RESONANTMASK]
+Name = Resonant Mask
+Description = The passive effect of this Pokemon's held Mask also applies to all allies in battle.
+
+[NODELINK]
+Name = Node Link
+Description = This Pokemon's attacks ignore type immunities granted by held items.
+
+[VEILANCHOR]
+Name = Veil Anchor
+Description = Prevents this Pokemon's Veil Meter from filling during battle. Has no effect outside battle.
+
+[CARNIVALS CHARM]
+Name = Carnival Charm
+Description = Charm and Attract moves affect all opponents on entry. Triggers once per battle.
+
+[DEEPRESONANCE]
+Name = Deep Resonance
+Description = Moves of the holder's Mask overlay type deal 1.2x damage in Deep Underveil zones.
+
+[ANCIENTCORE]
+Name = Ancient Core
+Description = This Pokemon takes 0.75x damage from moves of all types it was weak to before gaining its Ancient Form.
+
+[ROOTBOUND]
+Name = Root Bound
+Description = Prevents this Pokemon from being forced to switch out. Roots it to Gilded Ground if active.

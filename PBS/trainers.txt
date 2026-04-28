@@ -1,0 +1,243 @@
+# trainers.txt — All named trainers for Pokemon Gilded
+#
+# Format (Pokemon Essentials v21.1):
+#   TrainerType, TrainerName[, PartyID]
+#   Pokemon1,Level[,Item[,Move1,Move2,Move3,Move4[,Ability[,Gender[,Form[,Shiny[,Shadow[,Nature[,IVs]]]]]]]]]]
+#   ...
+#
+# Guidelines for this file:
+# - All Masque Leaders have two entries: a main-story team and a post-game
+#   rematch team (PartyID 2). Rematch teams are 6 Pokemon each.
+# - Unveiled Circuit trainers are post-game only (no second entry needed).
+# - Story bosses (Solenne's admin fights, Root Vein entity) are also listed.
+# - IVs are written as a 6-number string: HP,Atk,Def,Spa,Spd,Spe
+
+# ═════════════════════════════════════════════════════════════════════════════
+# MASQUE LEADERS — Main Story Teams
+# ═════════════════════════════════════════════════════════════════════════════
+
+# ── Masque 1: Brisca (Fairy) ─────────────────────────────────────────────────
+MasqueLeader,Brisca,1
+SNUBBULL,18,LIGHTMASK,Charm,PlayRough,Headbutt,TailWhip
+TOGETIC,20,LIGHTMASK,Fairy Wind,Metronome,BabyDollEyes,AncientPower
+MASQUELL,22,WARMASK,CarnivalFlare,Charm,Tackle,Leer,,Female
+
+# ── Masque 2: Halvris (Rock) ─────────────────────────────────────────────────
+MasqueLeader,Halvris,1
+GEODUDE,26,,Rockslide,Magnitude,MudSlap,SteathRock
+SHALEKIT,27,STONEMASK,Rockslide,Bite,Harden,MudSlap
+ONIX,28,STONEMASK,Rockslide,DragonBreath,Bind,Screech
+STONEBIND,30,EARTHMASK,Rockslide,AncientStamp,Harden,Curse
+
+# ── Masque 3: Tovi (Normal) ──────────────────────────────────────────────────
+MasqueLeader,Tovi,1
+GILDPAW,33,PLAINMASK,BodySlam,Charm,MudSlap,Leer
+DUNSPARCE,34,PLAINMASK,BodySlam,Rollout,AncientPower,Glare
+KANGASKHAN,35,PLAINMASK,BodySlam,Sucker Punch,Fake Out,CometPunch
+MASQUELL,37,STAGEFRONT,CarnivalFlare,Charm,PlayRough,DazzlingGleam,,Female,1
+
+# ── Masque 4: Ashe (Grass) ───────────────────────────────────────────────────
+MasqueLeader,Ashe,1
+TANGELA,40,ROOTMASK,GigaDrain,Constrict,PoisonPowder,SleepPowder
+BRACKENFERN,41,ASHENVEIL,GigaDrain,LeechSeed,Protect,Synthesis
+ROSERADE,43,ROOTMASK,SludgeBomb,PetalDance,PoisonPowder,GigaDrain
+MYCELORN,45,ASHENVEIL,MycelThread,GigaDrain,ShadowBall,HexAttack
+
+# ── Masque 5: Sela (Water) ───────────────────────────────────────────────────
+MasqueLeader,Sela,1
+SLOWBRO,46,WAVEMASK,Psychic,Surf,SlackOff,Yawn
+GLINTAIL,47,WAVEMASK,WaterPulse,Psybeam,AcidArmor,BubbleBeam
+VEILWEFT,49,WAVEMASK,WaterPulse,VeilSeep,NightShade,BubbleBeam
+GOLDUCK,51,TIDECROWN,Surf,Psychic,IceBeam,HydroPump
+
+# ── Masque 6: Brennu (Fire) ──────────────────────────────────────────────────
+MasqueLeader,Brennu,1
+HEATMOR,52,WARMASK,FireLash,Bug Bite,Lick,Incinerate
+ARCANINE,54,PYREFACE,Flamethrower,ExtremeSpeed,WildCharge,Crunch
+LANTERNOX,55,WARMASK,CarnivalFlare,ShadowBall,HexAttack,Flamethrower
+DELVERANG,57,PYREFACE,DeepEcho,CarnivalFlare,Crunch,Rockslide
+
+# ── Masque 7: Maren (Ground) ─────────────────────────────────────────────────
+MasqueLeader,Maren,1
+DIGLETT,57,EARTHMASK,Earthquake,RockTomb,MudSlap,SandAttack
+GROTTULA,58,VEINMASK,Earthquake,DarkPulse,Crunch,AncientStamp
+EXCADRILL,60,EARTHMASK,Earthquake,IronHead,Sandstorm,DrillRun
+STONEBIND,62,VEINMASK,AncientStamp,Earthquake,Curse,ShadowSneak
+
+# ── Masque 8: Callum (Electric) ──────────────────────────────────────────────
+MasqueLeader,Callum,1
+AMPHAROS,63,BOLTMASK,Thunderbolt,CottonGuard,DragonPulse,PowerGem
+JOLTEON,64,BOLTMASK,Thunderbolt,DoubleKick,Shadow Ball,QuickAttack
+SPELUNK,64,BOLTMASK,DeepEcho,Rockslide,Bite,Thunderpunch
+MANECTRIC,66,BOLTMASK,Thunderbolt,Flamethrower,Howl,WildCharge
+
+# ── Masque 9: Verik (Bug) ────────────────────────────────────────────────────
+MasqueLeader,Verik,1
+CAVECRAWL,67,BUGMASK,XScissor,EarthPower,AncientStamp,Agility
+MYCELORN,68,ASHENVEIL,MycelThread,GigaDrain,ShadowBall,Spore
+DEEPFOLD,69,BUGMASK,XScissor,DarkPulse,Psyshock,SwordsDance
+VAULTBORN,71,BUGMASK,XScissor,AncientStamp,EarthPower,HexAttack
+
+# ── Masque 10: Dorlan (Fighting) ─────────────────────────────────────────────
+MasqueLeader,Dorlan,1
+MACHAMP,72,FISTMASK,CrossChop,Earthquake,ThunderPunch,Payback
+BRIDGECREST,73,FISTMASK,VaultSmash,ForcePalm,Roost,TailWind
+GROTHANE,74,FISTMASK,VaultSmash,Earthquake,DarkPulse,Crunch
+HARIYAMA,76,FISTMASK,CloseCombat,HeavySlam,FakeOut,BulkUp
+
+# ── Masque 11: Orret (Poison) — Optional ─────────────────────────────────────
+MasqueLeader,Orret,1
+ARBOK,55,VENOMMASK,SludgeWave,Crunch,CoilUp,GlareStatus
+WEEZING,56,VENOMMASK,SludgeWave,HexAttack,WillOWisp,Explosion
+VEILWEFT,57,VENOMMASK,VeilSeep,SludgeBomb,WaterPulse,NightShade
+DRAPION,59,VENOMMASK,CrossPoison,Earthquake,NightSlash,SwordsDance
+
+# ── Masque 12: Cord Ashveil (Psychic) ────────────────────────────────────────
+MasqueLeader,Cord,1
+ALAKAZAM,78,ANCHORMASK,Psychic,ShadowBall,Focus Blast,Recover
+GARDEVOIR,79,MINDMASK,Psychic,Moonblast,Calm Mind,WillOWisp
+ESPEON,80,MINDMASK,Psychic,ShadowBall,Dazzling Gleam,MorningSun
+MASQUEVAULT,81,STAGEFRONT,Moonblast,Flamethrower,CarnivalFlare,Unveil
+SLOWKING,82,ANCHORMASK,Psychic,Scald,IceBeam,Nasty Plot
+CAUDALWEFT,84,ANCHORMASK,Veilstrike,Psychic,HydroPump,VeilSeep
+
+# ═════════════════════════════════════════════════════════════════════════════
+# MASQUE LEADERS — Post-Game Rematch Teams (PartyID 2)
+# ═════════════════════════════════════════════════════════════════════════════
+
+MasqueLeader,Brisca,2
+GRANBULL,75,STAGEFRONT,PlayRough,Crunch,TailWhip,Charm
+TOGEKISS,76,STAGEFRONT,AirSlash,Moonblast,AncientPower,NastyPlot
+SYLVEON,77,LIGHTMASK,Moonblast,HyperVoice,BabyDollEyes,Calm Mind
+CLEFABLE,78,LIGHTMASK,Moonblast,SoftBoiled,Minimize,Flamethrower
+GARDEVOIR,79,LIGHTMASK,Moonblast,Psychic,Calm Mind,WillOWisp
+MASQUEVAULT,82,STAGEFRONT,Moonblast,CarnivalFlare,Unveil,PlayRough,,Female
+
+MasqueLeader,Halvris,2
+GOLEM,75,STONEMASK,StoneEdge,Earthquake,Explosion,Stealth Rock
+TYRANITAR,77,STONEMASK,StoneEdge,Crunch,Earthquake,DragondDance
+RHYPERIOR,78,VEINMASK,StoneEdge,Earthquake,Megahorn,IcePunch
+SHALEKIT,79,STONEMASK,StoneEdge,Rockslide,Bite,IronDefense
+STONEBIND,80,EARTHMASK,AncientStamp,Earthquake,Curse,ShadowSneak
+DELVERANG,82,STONEMASK,DeepEcho,StoneEdge,DarkPulse,Crunch
+
+MasqueLeader,Tovi,3
+SNORLAX,76,PLAINMASK,BodySlam,Crunch,SelfDestruct,StockPile
+PORYGON2,77,PLAINMASK,TriAttack,ThunderBolt,IceBeam,Recover
+KANGASKHAN,78,PLAINMASK,BodySlam,FakeOut,Crunch,PowerUp Punch
+GILDPAW,79,PLAINMASK,BodySlam,MegaKick,Charm,HyperVoice
+BLISSEY,80,PLAINMASK,SoftBoiled,Seismic Toss,ToxicStatus,DoubleEdge
+MASQUELL,82,STAGEFRONT,CarnivalFlare,Charm,PlayRough,Unveil,,Female
+
+# (Remaining rematch teams abbreviated — full teams to be added per leader)
+
+# ═════════════════════════════════════════════════════════════════════════════
+# THE UNVEILED CIRCUIT — Post-Game Battles
+# ═════════════════════════════════════════════════════════════════════════════
+
+# ── U1: Sera Voss (Ghost) ─────────────────────────────────────────────────────
+UnveiledTrainer,SeraVoss
+GENGAR,80,HAUNTMASK,ShadowBall,SludgeWave,Substitute,Taunt
+MISMAGIUS,81,HAUNTMASK,ShadowBall,PowerGem,Mystical Fire,Mean Look
+CHANDELURE,82,HAUNTMASK,ShadowBall,Flamethrower,Energy Ball,WillOWisp
+RESOMASK,84,HOLLOWCORE,NodeVault,ShadowBall,IronDefense,MetalSound
+SPIRITOMB,85,HAUNTMASK,ShadowBall,DarkPulse,Calm Mind,Embargo
+CAUDALWEFT,87,HOLLOWCORE,Veilstrike,ShadowBall,HydroPump,VeilSeep
+
+# ── U2: Pell (Dark) ───────────────────────────────────────────────────────────
+UnveiledTrainer,Pell
+WEAVILE,80,SHADOWMASK,NightSlash,IcePunch,FakeOut,Pursuit
+HYDREIGON,82,SHADOWMASK,DarkPulse,DragonPulse,FlamethrowerFlamethrower,Roost
+DEEPFOLD,83,SHADOWMASK,DarkPulse,Psyshock,NightDaze,SwordsDance
+GROTHANE,84,SHADOWMASK,Earthquake,DarkPulse,Crunch,VaultSmash
+BISHARP,85,SHADOWMASK,IronHead,NightSlash,SwordsDance,Sucker Punch
+HONCHKROW,87,SHADOWMASK,DarkPulse,HeatWave,Hurricane,NastyPlot
+
+# ── U3: Armont (Steel) ────────────────────────────────────────────────────────
+UnveiledTrainer,Armont
+SCIZOR,80,IRONMASK,BulletPunch,XScissor,SwordsDance,RoostStatus
+AGGRON,82,IRONMASK,IronHead,StoneEdge,HeavySlam,Earthquake
+RESOMASK,83,IRONMASK,NodeVault,IronDefense,MetalSound,ShadowBall
+METAGROSS,85,IRONMASK,MeteorMash,Earthquake,Bullet Punch,IcePunch
+EMPOLEON,86,IRONMASK,FlashCannon,Surf,IceBoom,AquaJet
+KEYSTAVE,88,IRONMASK,NodeVault,FlashCannon,IronDefense,Recover
+
+# ── U4: Wren (Ice) ────────────────────────────────────────────────────────────
+UnveiledTrainer,Wren
+MAMOSWINE,80,ICEMASK,Icicle Crash,Earthquake,StoneEdge,AncientPower
+GLALIE,81,ICEMASK,Blizzard,Explosion,Spikes,IceShard
+CRESTMOTH,82,ICEMASK,Blizzard,BugBuzz,Quiver Dance,SleepPowder
+WALREIN,84,ICEMASK,Blizzard,Surf,SuperFang,Encore
+LAPRAS,85,ICEMASK,Blizzard,Surf,ThunderBolt,Sing
+FROSLASS,87,ICEMASK,Blizzard,ShadowBall,Spikes,Destiny Bond
+
+# ── U5: Linas (Flying) ────────────────────────────────────────────────────────
+UnveiledTrainer,Linas
+STARAPTOR,80,WINGMASK,BraveB ird,Close Combat,QuickAttack,FinalGambit
+SWELLOW,81,WINGMASK,BraveB ird,AerialAce,FacadeStatus,QuickAttack
+RIBBONWING,82,WINGMASK,AirSlash,Moonblast,QuiverDance,Roost
+TOGEKISS,84,STAGEFRONT,AirSlash,AncientPower,NastyPlot,TFollow Me
+MASQUEVAULT,85,WINGMASK,AirSlash,Moonblast,CarnivalFlare,Unveil,,Female
+BRIDGECREST,88,WINGMASK,BraveBird,VaultSmash,TailWind,Roost
+
+# ── U6: Hollow Warden (Dragon — Sub-legendary encounter) ─────────────────────
+# This is a legendary Pokemon battle used as the Unveiled champion fight.
+LegendaryBoss,HollowWarden
+HOLLOW_WARDEN,90,DEEPSCALE,DragonRush,Earthquake,StoneDepth,Crunch
+
+# ═════════════════════════════════════════════════════════════════════════════
+# RIVAL: CORD ASHVEIL — Story battle sequence
+# ═════════════════════════════════════════════════════════════════════════════
+
+# Battle 1 — Calder Hollow (player chose Fire starter → Cord uses Water)
+Rival,Cord,1
+MIREWEFT,7,,WaterGun,Tackle,Leer,Withdraw
+
+# Battle 2 — Fernway route
+Rival,Cord,2
+VEILWEFT,22,MINDMASK,WaterPulse,VeilSeep,NightShade,BubbleBeam
+ALAKAZAM,24,MINDMASK,Confusion,Psybeam,Kinesis,Recover
+
+# Battle 3 — Ashveil Plateau (Act 2, optional)
+Rival,Cord,3
+VEILWEFT,38,MINDMASK,Psychic,VeilSeep,ShadowBall,BubbleBeam
+ESPEON,40,MINDMASK,Psychic,MorningSun,DazzlingGleam,Psyshock
+BRACKENFERN,42,ROOTMASK,GigaDrain,LeechSeed,Synthesis,Protect
+
+# Battle 4 — Allervast Outskirts (Act 2 climax)
+Rival,Cord,4
+CAUDALWEFT,52,MINDMASK,Veilstrike,Psychic,VeilSeep,HydroPump
+ESPEON,53,ANCHORMASK,Psychic,ShadowBall,DazzlingGleam,MorningSun
+GARDEVOIR,55,MINDMASK,Psychic,Moonblast,Calm Mind,WillOWisp
+
+# (Masque 12 team already listed above)
+
+# ═════════════════════════════════════════════════════════════════════════════
+# STORY BOSSES
+# ═════════════════════════════════════════════════════════════════════════════
+
+# ── Carnival Admin Dorantha — Allervast Outskirts ─────────────────────────────
+CarnivalAdmin,Dorantha
+ARCANINE,48,PYREFACE,Flamethrower,ExtremeSpeed,WildCharge,Crunch
+WEEZING,49,VENOMMASK,SludgeWave,WillOWisp,HexAttack,Explosion
+MASQUEVAULT,52,WARMASK,CarnivalFlare,Charm,Flamethrower,PlayRough,,Female
+
+# ── Carnival Enforcer Viron — The Veiled Road ─────────────────────────────────
+CarnivalEnforcer,Viron
+HOUNDOOM,26,SHADOWMASK,DarkPulse,FlamethrowerFlamethrower,NastyPlot,Taunt
+LANTERNOX,27,WARMASK,CarnivalFlare,ShadowBall,Incinerate,HexAttack
+SPELUNK,28,STONEMASK,DeepEcho,Rockslide,Bite,Crunch
+
+# ── Root Vein Entity — The Root Veil (Final Boss) ─────────────────────────────
+# This Pokemon is not capturable. It's a temporary overlap form of both
+# Aureveil and Vaundral — listed here for battle data only.
+LegendaryBoss,RootVeinEntity
+ROOT_VEIN_ENTITY,70,ROOTMASK_T3,GoldenVeil,StoneDepth,Rootpulse,Unveil
+
+# ── Vaundral — True Underveil Extension Floor 5 (post-game, catchable) ────────
+LegendaryBoss,Vaundral
+VAUNDRAL,75,,StoneDepth,ShadowForce,Earthquake,Fissure
+
+# ── Aureveil — True Underveil Extension Floor 4 (post-game, catchable) ────────
+LegendaryBoss,Aureveil
+AUREVEIL,75,,GoldenVeil,Moonblast,Psychic,LightofRuin

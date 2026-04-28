@@ -1,0 +1,424 @@
+# items.txt — Masks and Custom Items for Pokemon Gilded
+#
+# Format (Pokemon Essentials v21.1):
+#   [INTERNAL_NAME]
+#   Name        = Display name
+#   PluralName  = Plural display name
+#   Price       = Buy price (sell = Price/2)
+#   Description = Flavour text
+#   Pocket      = Bag pocket (1=Items, 2=Medicine, 3=Balls, 4=TMs, 5=Berries, 6=Battle, 7=Key, 8=Masks)
+#   Use         = Use code (0=unusable outside battle)
+#   BattleUse   = Battle use code (4=held item effect)
+#   Tags        = Custom tags parsed by MaskSystem.rb
+#
+# Pocket 8 is added by the QoL plugin (dedicated Mask tab).
+
+# ═════════════════════════════════════════════════════════════════════════════
+# TIER 1 MASKS — Common, one per type
+# ═════════════════════════════════════════════════════════════════════════════
+
+[WARMASK]
+Name        = Warmask
+PluralName  = Warmaskes
+Price       = 800
+Description = A held item imbued with fire energy. Overlays the Fire type and boosts Fire moves by 10%.
+Pocket      = 8
+Use         = 0
+BattleUse   = 4
+Tags        = MASKTYPE_FIRE,MASKTIER_1
+
+[WAVEMASK]
+Name        = Wavemask
+PluralName  = Wavemaskes
+Price       = 800
+Description = A held item imbued with water energy. Overlays the Water type. Water moves ignore the halving effect of Rain.
+Pocket      = 8
+Use         = 0
+BattleUse   = 4
+Tags        = MASKTYPE_WATER,MASKTIER_1
+
+[ROOTMASK]
+Name        = Rootmask
+PluralName  = Rootmaskes
+Price       = 800
+Description = A held item imbued with grass energy. Overlays the Grass type. Absorbs Grass-type moves, healing 1/4 max HP.
+Pocket      = 8
+Use         = 0
+BattleUse   = 4
+Tags        = MASKTYPE_GRASS,MASKTIER_1
+
+[BOLTMASK]
+Name        = Boltmask
+PluralName  = Boltmaskes
+Price       = 800
+Description = A held item imbued with electric energy. Overlays the Electric type. Raises Speed by 1 when struck by an Electric move.
+Pocket      = 8
+Use         = 0
+BattleUse   = 4
+Tags        = MASKTYPE_ELECTRIC,MASKTIER_1
+
+[ICEMASK]
+Name        = Icemask
+PluralName  = Icemaskes
+Price       = 800
+Description = A held item imbued with ice energy. Overlays the Ice type. Protects against the Freeze status.
+Pocket      = 8
+Use         = 0
+BattleUse   = 4
+Tags        = MASKTYPE_ICE,MASKTIER_1
+
+[FISTMASK]
+Name        = Fistmask
+PluralName  = Fistmaskes
+Price       = 800
+Description = A held item imbued with fighting energy. Overlays the Fighting type. Contact moves deal 5% extra damage.
+Pocket      = 8
+Use         = 0
+BattleUse   = 4
+Tags        = MASKTYPE_FIGHTING,MASKTIER_1
+
+[VENOMMASK]
+Name        = Venommask
+PluralName  = Venommaskes
+Price       = 800
+Description = A held item imbued with poison energy. Overlays the Poison type. Poison-type moves always land, even on Steel types.
+Pocket      = 8
+Use         = 0
+BattleUse   = 4
+Tags        = MASKTYPE_POISON,MASKTIER_1
+
+[EARTHMASK]
+Name        = Earthmask
+PluralName  = Earthmaskes
+Price       = 800
+Description = A held item imbued with ground energy. Overlays the Ground type. Holder is immune to hazard damage on switch-in.
+Pocket      = 8
+Use         = 0
+BattleUse   = 4
+Tags        = MASKTYPE_GROUND,MASKTIER_1
+
+[WINGMASK]
+Name        = Wingmask
+PluralName  = Wingmaskes
+Price       = 800
+Description = A held item imbued with flying energy. Overlays the Flying type. Holder is immune to Arena Trap and Spider Web.
+Pocket      = 8
+Use         = 0
+BattleUse   = 4
+Tags        = MASKTYPE_FLYING,MASKTIER_1
+
+[MINDMASK]
+Name        = Mindmask
+PluralName  = Mindmaskes
+Price       = 800
+Description = A held item imbued with psychic energy. Overlays the Psychic type. Protects the holder from Taunt.
+Pocket      = 8
+Use         = 0
+BattleUse   = 4
+Tags        = MASKTYPE_PSYCHIC,MASKTIER_1
+
+[BUGMASK]
+Name        = Bugmask
+PluralName  = Bugmaskes
+Price       = 800
+Description = A held item imbued with bug energy. Overlays the Bug type. Bug-type moves deal 10% extra damage to Psychic and Dark types.
+Pocket      = 8
+Use         = 0
+BattleUse   = 4
+Tags        = MASKTYPE_BUG,MASKTIER_1
+
+[STONEMASK]
+Name        = Stonemask
+PluralName  = Stonemaskes
+Price       = 800
+Description = A held item imbued with rock energy. Overlays the Rock type. Sp. Def rises by 1 in Sandstorm.
+Pocket      = 8
+Use         = 0
+BattleUse   = 4
+Tags        = MASKTYPE_ROCK,MASKTIER_1
+
+[HAUNTMASK]
+Name        = Hauntmask
+PluralName  = Hauntmaskes
+Price       = 800
+Description = A held item imbued with ghost energy. Overlays the Ghost type. Ghost-type moves can strike Normal-type Pokemon.
+Pocket      = 8
+Use         = 0
+BattleUse   = 4
+Tags        = MASKTYPE_GHOST,MASKTIER_1
+
+[SCALEMASK]
+Name        = Scalemask
+PluralName  = Scalemaskes
+Price       = 800
+Description = A held item imbued with dragon energy. Overlays the Dragon type. Dragon-type moves deal 10% extra damage.
+Pocket      = 8
+Use         = 0
+BattleUse   = 4
+Tags        = MASKTYPE_DRAGON,MASKTIER_1
+
+[SHADOWMASK]
+Name        = Shadowmask
+PluralName  = Shadowmaskes
+Price       = 800
+Description = A held item imbued with dark energy. Overlays the Dark type. Immune to moves with Prankster-granted priority.
+Pocket      = 8
+Use         = 0
+BattleUse   = 4
+Tags        = MASKTYPE_DARK,MASKTIER_1
+
+[IRONMASK]
+Name        = Ironmask
+PluralName  = Ironmaskes
+Price       = 800
+Description = A held item imbued with steel energy. Overlays the Steel type. Holder is resistant to Poison and Burn status.
+Pocket      = 8
+Use         = 0
+BattleUse   = 4
+Tags        = MASKTYPE_STEEL,MASKTIER_1
+
+[LIGHTMASK]
+Name        = Lightmask
+PluralName  = Lightmaskes
+Price       = 800
+Description = A held item imbued with fairy energy. Overlays the Fairy type. Weakens Dark and Dragon moves on the field while held.
+Pocket      = 8
+Use         = 0
+BattleUse   = 4
+Tags        = MASKTYPE_FAIRY,MASKTIER_1
+
+[PLAINMASK]
+Name        = Plainmask
+PluralName  = Plainmaskes
+Price       = 800
+Description = A held item of quiet neutrality. Overlays the Normal type. The holder gains 10% bonus EXP.
+Pocket      = 8
+Use         = 0
+BattleUse   = 4
+Tags        = MASKTYPE_NORMAL,MASKTIER_1
+
+# ═════════════════════════════════════════════════════════════════════════════
+# TIER 2 MASKS — Masque rewards and key locations
+# ═════════════════════════════════════════════════════════════════════════════
+
+[ANCHORMASK]
+Name        = Anchormask
+PluralName  = Anchormaskes
+Price       = 0
+Description = Cord's gift before the final descent. Overlays Psychic. Prevents flinch. Holder always moves last in speed ties.
+Pocket      = 8
+Use         = 0
+BattleUse   = 4
+Tags        = MASKTYPE_PSYCHIC,MASKTIER_2
+
+[STAGEFRONT]
+Name        = Stagefront
+PluralName  = Stagefronts
+Price       = 0
+Description = A Mask from Brisca's personal collection. Overlays Fairy. Charm and Attract effects spread to both sides on entry.
+Pocket      = 8
+Use         = 0
+BattleUse   = 4
+Tags        = MASKTYPE_FAIRY,MASKTIER_2
+
+[HOLLOWCORE]
+Name        = Hollow Core
+PluralName  = Hollow Cores
+Price       = 0
+Description = A Mask that echoes with empty space. Overlays Ghost. Holder escapes any trapping move or ability instantly.
+Pocket      = 8
+Use         = 0
+BattleUse   = 4
+Tags        = MASKTYPE_GHOST,MASKTIER_2
+
+[VEINMASK]
+Name        = Veinmask
+PluralName  = Veinmaskes
+Price       = 0
+Description = Shaped from Root Vein crystal. Overlays Ground. Rootpulse and Veilstrike gain +15 BP when held.
+Pocket      = 8
+Use         = 0
+BattleUse   = 4
+Tags        = MASKTYPE_GROUND,MASKTIER_2
+
+[DEEPSCALE]
+Name        = Deepscale
+PluralName  = Deepscales
+Price       = 0
+Description = A Mask carved from deep-cave Dragon bone. Overlays Dragon. Dragon moves cannot be resisted while held.
+Pocket      = 8
+Use         = 0
+BattleUse   = 4
+Tags        = MASKTYPE_DRAGON,MASKTIER_2
+
+[PYREFACE]
+Name        = Pyre Face
+PluralName  = Pyre Faces
+Price       = 0
+Description = Brennu's hand-crafted Mask. Overlays Fire. Contact moves have a 20% chance to burn the attacker.
+Pocket      = 8
+Use         = 0
+BattleUse   = 4
+Tags        = MASKTYPE_FIRE,MASKTIER_2
+
+[TIDECROWN]
+Name        = Tidecrown
+PluralName  = Tidecrownks
+Price       = 0
+Description = A Mask shaped from deep-spring coral. Overlays Water. Summons Rain for 4 turns on battle entry (once per battle).
+Pocket      = 8
+Use         = 0
+BattleUse   = 4
+Tags        = MASKTYPE_WATER,MASKTIER_2
+
+[ASHENVEIL]
+Name        = Ashen Veil
+PluralName  = Ashen Veils
+Price       = 0
+Description = A Mask woven from bioluminescent fungal threads. Overlays Grass. Restores 1/8 HP each turn while active.
+Pocket      = 8
+Use         = 0
+BattleUse   = 4
+Tags        = MASKTYPE_GRASS,MASKTIER_2
+
+# ═════════════════════════════════════════════════════════════════════════════
+# TIER 3 MASKS — Post-game / legendary only
+# ═════════════════════════════════════════════════════════════════════════════
+
+[SELENNEMASK]
+Name        = Solenne's Mask
+PluralName  = Solenne's Masks
+Price       = 0
+Description = The Mask Solenne wore during the Carnival years. Overlays Fire and Psychic simultaneously. Raises all stats by 1 on battle entry.
+Pocket      = 8
+Use         = 0
+BattleUse   = 4
+Tags        = MASKTYPE_FIRE,MASKTYPE_PSYCHIC,MASKTIER_3
+
+[AUREVEILMASK]
+Name        = Aureveil Mask
+PluralName  = Aureveil Masks
+Price       = 0
+Description = A crystalline node-mask from the ancient grid. Overlays Psychic and Fairy. Sets Gilded Ground on entry. Cannot be knocked off.
+Pocket      = 8
+Use         = 0
+BattleUse   = 4
+Tags        = MASKTYPE_PSYCHIC,MASKTYPE_FAIRY,MASKTIER_3,UNREMOVABLE
+
+[VAUNDRALMASIK]
+Name        = Vaundral Mask
+PluralName  = Vaundral Masks
+Price       = 0
+Description = A void-stone node-mask from the deepest grid. Overlays Ghost and Ground. Sets Deep Veil terrain on entry. Cannot be knocked off.
+Pocket      = 8
+Use         = 0
+BattleUse   = 4
+Tags        = MASKTYPE_GHOST,MASKTYPE_GROUND,MASKTIER_3,UNREMOVABLE
+
+[ROOTMASK_T3]
+Name        = Root Mask
+PluralName  = Root Masks
+Price       = 0
+Description = The original anchor node of the ancient grid. Overlays all types neutrally. Moves never miss. 1.1x all damage. Cannot be held by opponents.
+Pocket      = 8
+Use         = 0
+BattleUse   = 4
+Tags        = MASKTYPE_ALL,MASKTIER_3,UNREMOVABLE,PLAYERONLY
+
+# ═════════════════════════════════════════════════════════════════════════════
+# FORM-TRIGGER ITEMS
+# ═════════════════════════════════════════════════════════════════════════════
+
+[SEALEDMASK]
+Name        = Sealedmask
+PluralName  = Sealedmaskes
+Price       = 1200
+Description = When held, suppresses the Veil Form transformation. The Veil Meter still fills, but the form does not change.
+Pocket      = 8
+Use         = 0
+BattleUse   = 4
+Tags        = VEILSUPPRESSOR
+
+[CARNIVALSHARD]
+Name        = Carnival Shard
+PluralName  = Carnival Shards
+Price       = 0
+Description = A fragment of refined Gilded mineral. When a compatible Pokemon levels up while holding this in Allervast, it gains a Carnival Form.
+Pocket      = 1
+Use         = 3
+BattleUse   = 0
+Tags        = CARNIVALFORM_TRIGGER
+
+[ANCIENTSHARD]
+Name        = Ancient Shard
+PluralName  = Ancient Shards
+Price       = 0
+Description = A geometric chip of pre-civilization stone. Use in Ancient Threshold to revert a compatible Pokemon to its Ancient Form.
+Pocket      = 1
+Use         = 3
+BattleUse   = 0
+Tags        = ANCIENTFORM_TRIGGER
+
+[VEILACCELERATOR]
+Name        = Veil Accelerator
+PluralName  = Veil Accelerators
+Price       = 0
+Description = Underground-market item from Deepmere. Fills the Veil Meter of a party Pokemon by 25%.
+Pocket      = 1
+Use         = 3
+BattleUse   = 0
+Tags        = VEILMETER_ITEM
+
+[VEILRESET]
+Name        = Veil Reset
+PluralName  = Veil Resets
+Price       = 2000
+Description = Clears a Pokemon's Veil Meter entirely, removing its Veil Form if it hadn't yet hit Veil Lock.
+Pocket      = 1
+Use         = 3
+BattleUse   = 0
+Tags        = VEILMETER_RESET
+
+# ═════════════════════════════════════════════════════════════════════════════
+# KEY ITEMS
+# ═════════════════════════════════════════════════════════════════════════════
+
+[MASKARCHIVELOG]
+Name        = Mask Archive Log
+PluralName  = Mask Archive Logs
+Price       = 0
+Description = A record given by Orret. Tracks all Masks found and fused in this save file. Accessible from the bag's Mask tab.
+Pocket      = 7
+Use         = 2
+BattleUse   = 0
+Tags        = KEY_ITEM
+
+[VEILMETERDEVICE]
+Name        = Veil Meter Device
+PluralName  = Veil Meter Devices
+Price       = 0
+Description = Prof. Vellan's instrument. Displays the Veil Meter for all party Pokemon on the Poketch overlay.
+Pocket      = 7
+Use         = 2
+BattleUse   = 0
+Tags        = KEY_ITEM
+
+[EXPEDITIONPACK]
+Name        = Expedition Pack
+PluralName  = Expedition Packs
+Price       = 0
+Description = Given by Deepmere's expedition coordinator. Allows you to send Pokemon on underground expeditions from the Deepmere board.
+Pocket      = 7
+Use         = 2
+BattleUse   = 0
+Tags        = KEY_ITEM
+
+[PHOTODEXCAMERA]
+Name        = Photo Camera
+PluralName  = Photo Cameras
+Price       = 0
+Description = Vellan's old field camera. Take photos of wild Pokemon to unlock complete Dex entries. Track 30 legendary shots.
+Pocket      = 7
+Use         = 2
+BattleUse   = 0
+Tags        = KEY_ITEM

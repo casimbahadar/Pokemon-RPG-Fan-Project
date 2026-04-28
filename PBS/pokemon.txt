@@ -1,0 +1,680 @@
+# pokemon.txt — Starters, Fakemon, and Form entries for Pokemon Gilded
+#
+# Format (Pokemon Essentials v21.1):
+#   [INTERNAL_NAME]
+#   Name         = Display name
+#   Types        = Type1[,Type2]
+#   BaseStats    = HP,Atk,Def,Spa,Spd,Spe
+#   GenderRate   = AlwaysMale/AlwaysFemale/FemaleOneEighth/Female25Percent/
+#                  Female50Percent/Female75Percent/AlwaysGenderless
+#   GrowthRate   = Fast/MediumFast/MediumSlow/Slow/Erratic/Fluctuating
+#   BaseEXP      = EXP dropped on defeat
+#   EVs          = HP,Atk,Def,Spa,Spd,Spe (total should be 3 for most)
+#   CatchRate    = 0–255 (45 = standard, 3 = legendary)
+#   Happiness    = 0–255 (70 = standard)
+#   Abilities    = Ability1[,Ability2[,HiddenAbility]]
+#   HiddenAbility= Hidden ability (if not already in Abilities line)
+#   Moves        = Level,MoveName (one per line)
+#   TutorMoves   = MoveName,... (comma-separated)
+#   EggMoves     = MoveName,... (comma-separated)
+#   Compatibility= EggGroup1[,EggGroup2]
+#   StepsToHatch = Steps
+#   Height       = Height in metres (e.g. 0.4)
+#   Weight       = Weight in kg
+#   Color        = Red/Blue/Yellow/Green/Black/Brown/Purple/Gray/White/Pink
+#   Shape        = Quadruped/Bipedal/BipedalTail/etc.
+#   Habitat      = Grassland/Forest/WatersEdge/Sea/Cave/Mountain/RoughTerrain/Urban/Rare
+#   Kind         = Pokedex category name (one or two words)
+#   Pokedex      = Pokedex description
+#   WildItemCommon    = Item (held 50%)
+#   WildItemUncommon  = Item (held 5%)
+#   WildItemRare      = Item (held 1%)
+#   Evolutions   = EvolutionTarget,EvolutionMethod,EvolutionParameter
+#
+# NOTE: Only Fakemon and form entries are listed here. Standard Pokemon are
+# inherited from the PE base game and need no re-entry. Add existing Pokemon
+# overrides below only if a stat or moveset change is needed for balance.
+
+# ═════════════════════════════════════════════════════════════════════════════
+# STARTERS
+# ═════════════════════════════════════════════════════════════════════════════
+
+[LAVELL]
+Name         = Lavell
+Types        = FIRE
+BaseStats    = 45,45,40,55,40,65
+GenderRate   = Female50Percent
+GrowthRate   = MediumSlow
+BaseEXP      = 62
+EVs          = 0,0,0,0,0,1
+CatchRate    = 45
+Happiness    = 70
+Abilities    = MASKRESONANCE
+Moves        = 1,Tackle
+              1,Leer
+              5,Ember
+              9,Growl
+              13,QuickAttack
+              17,Charm
+              21,FireSpin
+              27,Attract
+              33,Flamethrower
+              39,MaskShift
+              45,FairyWind
+              51,HeatWave
+Compatibility= Field,Fairy
+StepsToHatch = 5120
+Height       = 0.4
+Weight       = 6.8
+Color        = Red
+Shape        = Quadruped
+Habitat      = Urban
+Kind         = Theatre Fox
+Pokedex      = A fox whose porcelain mask grew directly from its face at birth. The mask pattern changes subtly with its mood, though it never falls off.
+Evolutions   = SCARLAVEL,Level,16
+
+[SCARLAVEL]
+Name         = Scarlavel
+Types        = FIRE,FAIRY
+BaseStats    = 60,65,50,75,50,80
+GenderRate   = Female50Percent
+GrowthRate   = MediumSlow
+BaseEXP      = 142
+EVs          = 0,0,0,1,0,1
+CatchRate    = 45
+Happiness    = 70
+Abilities    = MASKRESONANCE
+Moves        = 1,Tackle
+              1,Leer
+              1,Ember
+              1,Growl
+              17,Charm
+              21,FireSpin
+              27,Attract
+              33,Flamethrower
+              39,MaskShift
+              45,DazzlingGleam
+              51,HeatWave
+              57,PlayRough
+Compatibility= Field,Fairy
+StepsToHatch = 5120
+Height       = 0.8
+Weight       = 18.2
+Color        = Red
+Shape        = Quadruped
+Habitat      = Urban
+Kind         = Masquerade Fox
+Pokedex      = Its mask has fully fused with its face. It can change the mask's pattern at will, using it to express a range of performances during festivals.
+Evolutions   = VELANTRIX,Level,36
+
+[VELANTRIX]
+Name         = Velantrix
+Types        = FIRE,FAIRY
+BaseStats    = 80,75,65,110,75,95
+GenderRate   = Female50Percent
+GrowthRate   = MediumSlow
+BaseEXP      = 240
+EVs          = 0,0,0,3,0,0
+CatchRate    = 45
+Happiness    = 70
+Abilities    = MASKRESONANCE
+Moves        = 1,Tackle
+              1,Leer
+              1,Ember
+              1,Growl
+              1,Charm
+              33,Flamethrower
+              39,MaskShift
+              45,DazzlingGleam
+              51,HeatWave
+              57,PlayRough
+              63,Unveil
+              69,Moonblast
+Compatibility= Field,Fairy
+StepsToHatch = 5120
+Height       = 1.4
+Weight       = 42.0
+Color        = Red
+Shape        = Quadruped
+Habitat      = Urban
+Kind         = Grand Masque
+Pokedex      = The mask now covers its entire face save for its eyes. When it performs Unveil, the mask shatters and reforms, channelling enormous fire and fairy energy in a single burst.
+WildItemRare = WARMASK
+
+[GROTTKIN]
+Name         = Grottkin
+Types        = GROUND
+BaseStats    = 50,55,45,35,45,45
+GenderRate   = Female50Percent
+GrowthRate   = MediumSlow
+BaseEXP      = 62
+EVs          = 0,1,0,0,0,0
+CatchRate    = 45
+Happiness    = 70
+Abilities    = CAVEDEPTH
+Moves        = 1,Tackle
+              1,Growl
+              5,MudSlap
+              9,Bite
+              13,Dig
+              17,SandAttack
+              21,Crunch
+              27,Bulldoze
+              33,StoneEdge
+              39,AncientStamp
+              45,Earthquake
+Compatibility= Field,Monster
+StepsToHatch = 5120
+Height       = 0.3
+Weight       = 7.5
+Color        = Brown
+Shape        = Quadruped
+Habitat      = Cave
+Kind         = Hollow Mole
+Pokedex      = A mole with a chest cavity that absorbs terrain energy. In underground zones, items deposited in the cavity are slowly transmuted into useful minerals.
+Evolutions   = GROTTULA,Level,16
+
+[GROTTULA]
+Name         = Grottula
+Types        = GROUND,DARK
+BaseStats    = 70,75,60,50,60,55
+GenderRate   = Female50Percent
+GrowthRate   = MediumSlow
+BaseEXP      = 142
+EVs          = 0,2,0,0,0,0
+CatchRate    = 45
+Happiness    = 70
+Abilities    = CAVEDEPTH
+Moves        = 1,Tackle
+              1,Growl
+              1,MudSlap
+              1,Bite
+              21,Crunch
+              27,Bulldoze
+              33,StoneEdge
+              39,AncientStamp
+              45,Earthquake
+              51,DarkPulse
+              57,Fissure
+Compatibility= Field,Monster
+StepsToHatch = 5120
+Height       = 0.7
+Weight       = 28.0
+Color        = Brown
+Shape        = Quadruped
+Habitat      = Cave
+Kind         = Deep Mole
+Pokedex      = Its chest cavity has grown large enough to carry a small Pokemon inside. Some trainers report that items stored inside come out polished and slightly enhanced.
+Evolutions   = GROTHANE,Level,36
+
+[GROTHANE]
+Name         = Grothane
+Types        = GROUND,DARK
+BaseStats    = 90,110,80,65,80,60
+GenderRate   = Female50Percent
+GrowthRate   = MediumSlow
+BaseEXP      = 240
+EVs          = 0,3,0,0,0,0
+CatchRate    = 45
+Happiness    = 70
+Abilities    = CAVEDEPTH
+Moves        = 1,Tackle
+              1,Growl
+              1,MudSlap
+              1,Bite
+              1,Crunch
+              45,Earthquake
+              51,DarkPulse
+              57,Fissure
+              63,VaultSmash
+              69,Rockslide
+Compatibility= Field,Monster
+StepsToHatch = 5120
+Height       = 1.6
+Weight       = 98.0
+Color        = Brown
+Shape        = Quadruped
+Habitat      = Cave
+Kind         = Void Mole
+Pokedex      = The chest cavity now runs the full length of its body. In deep underground zones, it can phase partially through rock. Its Cave Depth ability means no terrain can slow it.
+WildItemRare = EARTHMASK
+
+[MIREWEFT]
+Name         = Mireweft
+Types        = WATER
+BaseStats    = 48,35,40,60,50,57
+GenderRate   = Female50Percent
+GrowthRate   = MediumSlow
+BaseEXP      = 62
+EVs          = 0,0,0,1,0,0
+CatchRate    = 45
+Happiness    = 70
+Abilities    = UNDERCURRENT
+Moves        = 1,Splash
+              1,Withdraw
+              5,WaterGun
+              9,Leer
+              13,Hex
+              17,BubbleBeam
+              21,Spite
+              27,WaterPulse
+              33,NightShade
+              39,VeilSeep
+              45,ShadowBall
+              51,HydroPump
+Compatibility= Water1,Amorphous
+StepsToHatch = 5120
+Height       = 0.5
+Weight       = 3.2
+Color        = Blue
+Shape        = Amorphous
+Habitat      = WatersEdge
+Kind         = River Cloak
+Pokedex      = It drifts through underground rivers with its cloak-like body spread wide. Its edges are indistinct — it is difficult to tell where the Pokemon ends and the water begins.
+Evolutions   = VEILWEFT,Level,16
+
+[VEILWEFT]
+Name         = Veilweft
+Types        = WATER,GHOST
+BaseStats    = 65,45,55,80,65,72
+GenderRate   = Female50Percent
+GrowthRate   = MediumSlow
+BaseEXP      = 142
+EVs          = 0,0,0,2,0,0
+CatchRate    = 45
+Happiness    = 70
+Abilities    = UNDERCURRENT
+Moves        = 1,Splash
+              1,Withdraw
+              1,WaterGun
+              1,Leer
+              17,BubbleBeam
+              21,Spite
+              27,WaterPulse
+              33,NightShade
+              39,VeilSeep
+              45,ShadowBall
+              51,HydroPump
+              57,Veilstrike
+Compatibility= Water1,Amorphous
+StepsToHatch = 5120
+Height       = 0.9
+Weight       = 5.5
+Color        = Blue
+Shape        = Amorphous
+Habitat      = Cave
+Kind         = Veil Ghost
+Pokedex      = It can phase through rock walls when moving between underground waterways. Trainers who try to carry it out of the Underveil report it becomes heavier with each step upward.
+Evolutions   = CAUDALWEFT,Level,36
+
+[CAUDALWEFT]
+Name         = Caudalweft
+Types        = WATER,GHOST
+BaseStats    = 85,55,70,110,85,85
+GenderRate   = Female50Percent
+GrowthRate   = MediumSlow
+BaseEXP      = 240
+EVs          = 0,0,0,3,0,0
+CatchRate    = 45
+Happiness    = 70
+Abilities    = UNDERCURRENT
+Moves        = 1,Splash
+              1,Withdraw
+              1,WaterGun
+              1,Leer
+              1,BubbleBeam
+              45,ShadowBall
+              51,HydroPump
+              57,Veilstrike
+              63,Unveil
+              69,HydroPump
+Compatibility= Water1,Amorphous
+StepsToHatch = 5120
+Height       = 2.1
+Weight       = 18.0
+Color        = Blue
+Shape        = Amorphous
+Habitat      = Cave
+Kind         = River Sovereign
+Pokedex      = Its body spans the width of an underground river. Anything that touches it loses 1/8 of its strength to the current. Ancient murals in the Fungal Gallery depict it as a guardian of river crossings.
+WildItemRare = WAVEMASK
+
+# ═════════════════════════════════════════════════════════════════════════════
+# SELECTED FAKEMON (representative entries; full list in separate design doc)
+# ═════════════════════════════════════════════════════════════════════════════
+
+[MASQUELL]
+Name         = Masquell
+Types        = FIRE,NORMAL
+BaseStats    = 50,55,40,60,40,70
+GenderRate   = Female50Percent
+GrowthRate   = MediumFast
+BaseEXP      = 80
+EVs          = 0,0,0,0,0,1
+CatchRate    = 120
+Happiness    = 70
+Abilities    = RUNAWAY,FLAMEBODY,CARNIVALS CHARM
+Moves        = 1,Tackle
+              1,Leer
+              5,Ember
+              10,BabyDollEyes
+              15,CarnivalFlare
+              20,Charm
+              28,Flamethrower
+              36,Swagger
+              44,Unveil
+Compatibility= Field,Fairy
+StepsToHatch = 4080
+Height       = 0.5
+Weight       = 8.0
+Color        = Red
+Shape        = Bipedal
+Habitat      = Urban
+Kind         = Jester
+Pokedex      = A small jester Pokemon with interchangeable paper masks on its face. It swaps masks mid-performance to confuse both audience and opponents.
+Evolutions   = MASQUEVAULT,HoldItem,ANCHORMASK
+
+[MASQUEVAULT]
+Name         = Masquevault
+Types        = FIRE,FAIRY
+BaseStats    = 75,75,60,95,65,90
+GenderRate   = Female50Percent
+GrowthRate   = MediumFast
+BaseEXP      = 178
+EVs          = 0,0,0,2,0,1
+CatchRate    = 45
+Happiness    = 70
+Abilities    = MASKRESONANCE,FLAMEBODY,CARNIVALS CHARM
+Moves        = 1,Tackle
+              1,Leer
+              1,Ember
+              1,BabyDollEyes
+              20,Charm
+              28,Flamethrower
+              36,Swagger
+              44,Unveil
+              52,PlayRough
+              60,Moonblast
+Compatibility= Field,Fairy
+StepsToHatch = 4080
+Height       = 1.1
+Weight       = 22.0
+Color        = Red
+Shape        = Bipedal
+Habitat      = Urban
+Kind         = Grand Jester
+Pokedex      = When it evolved, its interchangeable masks fused into a single permanent Mask — one that channels the combined energy of every mask it ever wore. It dances as it battles.
+
+[SPELUNK]
+Name         = Spelunk
+Types        = ROCK,DARK
+BaseStats    = 50,45,60,35,55,40
+GenderRate   = FemaleOneEighth
+GrowthRate   = MediumFast
+BaseEXP      = 75
+EVs          = 0,0,1,0,0,0
+CatchRate    = 150
+Happiness    = 70
+Abilities    = INNERFOCUS,VEILPULSE
+Moves        = 1,Tackle
+              1,Leer
+              4,RockSmash
+              8,Bite
+              12,Supersonic
+              18,Crunch
+              24,Rockslide
+              32,DarkPulse
+              40,DeepEcho
+Compatibility= Flying
+StepsToHatch = 3840
+Height       = 0.3
+Weight       = 4.0
+Color        = Gray
+Shape        = Wings
+Habitat      = Cave
+Kind         = Echo Bat
+Pokedex      = Its echolocation produces a frequency that, in the deepest caves, sounds uncannily like the Carnival music it has heard drifting down from above for generations.
+Evolutions   = DELVERANG,Level,30
+
+[DELVERANG]
+Name         = Delverang
+Types        = ROCK,DARK
+BaseStats    = 75,70,85,60,80,65
+GenderRate   = FemaleOneEighth
+GrowthRate   = MediumFast
+BaseEXP      = 170
+EVs          = 0,0,2,0,1,0
+CatchRate    = 45
+Happiness    = 70
+Abilities    = INNERFOCUS,VEILPULSE
+Moves        = 1,Tackle
+              1,Leer
+              1,RockSmash
+              1,Bite
+              18,Crunch
+              24,Rockslide
+              32,DarkPulse
+              40,DeepEcho
+              50,StoneEdge
+              60,NightDaze
+Compatibility= Flying
+StepsToHatch = 3840
+Height       = 0.9
+Weight       = 32.0
+Color        = Gray
+Shape        = Wings
+Habitat      = Cave
+Kind         = Resonance Bat
+Pokedex      = Its echolocation now creates visible sound rings in the Underveil's bioluminescent atmosphere. The rings are identical in pattern to the ancient murals in the Fungal Gallery.
+
+[STONEBIND]
+Name         = Stonebind
+Types        = ROCK,GHOST
+BaseStats    = 90,100,110,40,60,15
+GenderRate   = AlwaysGenderless
+GrowthRate   = Slow
+BaseEXP      = 165
+EVs          = 0,0,3,0,0,0
+CatchRate    = 60
+Happiness    = 35
+Abilities    = STURDY,ROOTBOUND
+Moves        = 1,Tackle
+              1,Harden
+              8,Smackdown
+              16,Rockslide
+              24,Curse
+              32,ShadowSneak
+              40,AncientStamp
+              50,StoneEdge
+              60,Phantom Force
+Compatibility= Mineral
+StepsToHatch = 7680
+Height       = 0.8
+Weight       = 185.0
+Color        = Gray
+Shape        = Amorphous
+Habitat      = Cave
+Kind         = Drop Stalactite
+Pokedex      = It spends years clinging to cave ceilings, perfectly still. When prey passes beneath, it releases its grip and lands with enough force to fracture the cave floor.
+
+[RESOMASK]
+Name         = Resomask
+Types        = GHOST,STEEL
+BaseStats    = 60,55,90,100,95,45
+GenderRate   = AlwaysGenderless
+GrowthRate   = MediumSlow
+BaseEXP      = 160
+EVs          = 0,0,0,2,1,0
+CatchRate    = 30
+Happiness    = 35
+Abilities    = LEVITATE,RESONANTMASK
+Moves        = 1,Confusion
+              1,IronDefense
+              10,HexAttack
+              20,IronHead
+              30,NodeVault
+              40,ShadowBall
+              50,MetalSound
+              60,Unveil
+Compatibility= Amorphous,Mineral
+StepsToHatch = 7680
+Height       = 0.6
+Weight       = 14.0
+Color        = White
+Shape        = Amorphous
+Habitat      = Cave
+Kind         = Node Mask
+Pokedex      = A floating ancient Mask with no body behind it. The mask shape exactly matches one of the 18 niches in the Resonance Chamber. Researchers believe these are mask nodes that were never fully installed.
+WildItemCommon = HAUNTMASK
+
+[DEEPFOLD]
+Name         = Deepfold
+Types        = DARK,PSYCHIC
+BaseStats    = 55,100,35,100,35,95
+GenderRate   = AlwaysGenderless
+GrowthRate   = Fast
+BaseEXP      = 140
+EVs          = 0,1,0,1,0,1
+CatchRate    = 45
+Happiness    = 70
+Abilities    = OWNTEMPO,NODELINK
+Moves        = 1,Confusion
+              1,Leer
+              8,Bite
+              15,Psybeam
+              22,Crunch
+              30,DarkPulse
+              38,Psyshock
+              46,NightDaze
+              55,DeepEcho
+Compatibility= Amorphous
+StepsToHatch = 5120
+Height       = 0.3
+Weight       = 0.8
+Color        = Black
+Shape        = Amorphous
+Habitat      = Cave
+Kind         = Paper Creature
+Pokedex      = In its rest state it is flat as a sheet of paper. When it attacks, it unfolds to triple its resting size in under a second, striking before opponents can react.
+
+# ═════════════════════════════════════════════════════════════════════════════
+# VEIL FORMS
+# Defined as form variants of their base entries.
+# Format: append _VEIL to the internal name.
+# ═════════════════════════════════════════════════════════════════════════════
+
+[SPELUNK_VEIL]
+Name         = Spelunk
+FormName     = Veil Form
+Types        = ROCK,GHOST
+BaseStats    = 50,45,65,50,65,30
+GenderRate   = FemaleOneEighth
+GrowthRate   = MediumFast
+BaseEXP      = 75
+EVs          = 0,0,1,0,1,0
+CatchRate    = 150
+Happiness    = 35
+Abilities    = VEILPULSE
+Moves        = 1,Tackle
+              1,Leer
+              4,RockSmash
+              8,Astonish
+              12,Supersonic
+              18,ShadowSneak
+              24,Rockslide
+              32,ShadowBall
+              40,DeepEcho
+Color        = White
+Pokedex      = After prolonged Underveil exposure, the dark energy in Spelunk's echolocation has shifted to ghostly resonance. Its pulse now passes through solid rock rather than bouncing off it.
+
+[MASQUELL_VEIL]
+Name         = Masquell
+FormName     = Veil Form
+Types        = FIRE,GHOST
+BaseStats    = 50,55,40,70,50,65
+GenderRate   = Female50Percent
+GrowthRate   = MediumFast
+BaseEXP      = 80
+EVs          = 0,0,0,1,0,0
+CatchRate    = 120
+Happiness    = 35
+Abilities    = VEILPULSE,FLAMEBODY
+Moves        = 1,Tackle
+              1,Leer
+              5,Ember
+              10,Astonish
+              15,CarnivalFlare
+              20,HexAttack
+              28,Flamethrower
+              36,ShadowBall
+              44,Veilstrike
+Color        = White
+Pokedex      = Underground exposure has caused Masquell's paper masks to fuse permanently to its face, exactly like Lavell's. The original jester markings are no longer visible beneath them.
+
+# ═════════════════════════════════════════════════════════════════════════════
+# LEGENDARIES
+# ═════════════════════════════════════════════════════════════════════════════
+
+[AUREVEIL]
+Name         = Aureveil
+Types        = PSYCHIC,FAIRY
+BaseStats    = 100,85,100,130,100,85
+GenderRate   = AlwaysGenderless
+GrowthRate   = Slow
+BaseEXP      = 340
+EVs          = 0,0,0,3,0,0
+CatchRate    = 3
+Happiness    = 0
+Abilities    = GILDEDSKIN
+Moves        = 1,Confusion
+              1,Tackle
+              10,Moonblast
+              20,Psyshock
+              30,GoldenVeil
+              40,Calm Mind
+              50,Psychic
+              60,Moonblast
+              70,GoldenVeil
+              80,LightofRuin
+Compatibility= Undiscovered
+StepsToHatch = 30720
+Height       = 3.2
+Weight       = 210.0
+Color        = Yellow
+Shape        = Quadruped
+Habitat      = Rare
+Kind         = Surface Sovereign
+Pokedex      = The ancient civilization built their node grid in Aureveil's image. When the grid fails, Aureveil's crystalline body begins to fracture, starting at the antlers.
+WildItemRare = AUREVEILMASK
+
+[VAUNDRAL]
+Name         = Vaundral
+Types        = GHOST,GROUND
+BaseStats    = 120,100,95,120,95,70
+GenderRate   = AlwaysGenderless
+GrowthRate   = Slow
+BaseEXP      = 340
+EVs          = 0,0,0,3,0,0
+CatchRate    = 3
+Happiness    = 0
+Abilities    = ROOTBOUND
+Moves        = 1,Astonish
+              1,Tackle
+              10,ShadowBall
+              20,Earthquake
+              30,StoneDepth
+              40,Curse
+              50,ShadowForce
+              60,Fissure
+              70,StoneDepth
+              80,Spectral Thief
+Compatibility= Undiscovered
+StepsToHatch = 30720
+Height       = 8.5
+Weight       = 0.1
+Color        = Black
+Shape        = Serpentine
+Habitat      = Rare
+Kind         = Underveil Sovereign
+Pokedex      = Its body spans the lowest Underveil chamber. The ancient people believed Vaundral did not live in the Underveil — it was the Underveil, and the cave network grew around it.
+WildItemRare = VAUNDRALMASIK

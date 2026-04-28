@@ -1,0 +1,97 @@
+# trainer_types.txt — Trainer class definitions for Pokemon Gilded
+#
+# Format (Pokemon Essentials v21.1):
+#   [INTERNAL_NAME]
+#   Name      = Display name (singular)
+#   Money     = Base prize money multiplier
+#   Gender    = Male/Female/Mixed (default Mixed)
+#   Skill     = 0–255 (AI sophistication; 128 = standard gym, 200 = leader)
+#   Flags     = IsGymLeader / IsEliteFour / etc.
+#   IntroBGM  = Optional battle intro music file
+
+[MASQUELEADER]
+Name     = Masque Leader
+Money    = 80
+Gender   = Mixed
+Skill    = 200
+Flags    = IsGymLeader
+
+[UNVEILEDTRAINER]
+Name     = The Unveiled
+Money    = 100
+Gender   = Mixed
+Skill    = 220
+Flags    = IsEliteFour
+
+[LEGENDARYBOSS]
+Name     = Ancient Power
+Money    = 0
+Gender   = Mixed
+Skill    = 255
+Flags    = IsFinalBoss
+
+[RIVAL]
+Name     = Rival
+Money    = 60
+Gender   = Mixed
+Skill    = 160
+
+[CARNIVALADMIN]
+Name     = Carnival Admin
+Money    = 70
+Gender   = Mixed
+Skill    = 170
+
+[CARNIVALENFORCER]
+Name     = Carnival Enforcer
+Money    = 50
+Gender   = Mixed
+Skill    = 130
+
+[POKEMONRANGER]
+Name     = Ranger
+Money    = 40
+Gender   = Mixed
+Skill    = 100
+
+[HIKER]
+Name     = Hiker
+Money    = 30
+Gender   = Male
+Skill    = 80
+
+[MINER]
+Name     = Miner
+Money    = 35
+Gender   = Mixed
+Skill    = 85
+
+[PERFORMER]
+Name     = Performer
+Money    = 35
+Gender   = Mixed
+Skill    = 100
+
+[DEEPMERERESIDER]
+Name     = Deepmere Resider
+Money    = 30
+Gender   = Mixed
+Skill    = 90
+
+[ARCHAEOLOGIST]
+Name     = Archaeologist
+Money    = 40
+Gender   = Mixed
+Skill    = 100
+
+[ENTOMOLOGIST]
+Name     = Entomologist
+Money    = 40
+Gender   = Mixed
+Skill    = 100
+
+[BOTANIST]
+Name     = Botanist
+Money    = 40
+Gender   = Mixed
+Skill    = 100

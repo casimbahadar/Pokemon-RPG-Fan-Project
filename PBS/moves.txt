@@ -1,0 +1,199 @@
+# moves.txt — Custom Moves for Pokemon Gilded
+#
+# Format (Pokemon Essentials v21.1):
+#   [INTERNAL_NAME]
+#   Name         = Display name
+#   Type         = Type constant
+#   Category     = Physical / Special / Status
+#   Power        = Base power (0 for Status)
+#   Accuracy     = Hit chance (0 = always hits)
+#   TotalPP      = Max PP
+#   Target       = Target code (NearFoe, Foe, Self, AllNearFoes, etc.)
+#   Priority     = Priority bracket (0 = normal)
+#   FunctionCode = Battle function code (or custom handler in FieldEffects)
+#   Flags        = Comma-separated flag list (Contact, Sound, etc.)
+#   Description  = Flavour text
+
+# ── Signature moves ───────────────────────────────────────────────────────────
+
+[UNVEIL]
+Name         = Unveil
+Type         = NORMAL
+Category     = Special
+Power        = 1
+Accuracy     = 0
+TotalPP      = 1
+Target       = NearFoe
+Priority     = 0
+FunctionCode = UnveilAttack
+Flags        =
+Description  = Consumes the user's held Mask. Power scales with the Mask's tier: Tier 1 = 80 BP, Tier 2 = 100 BP, Tier 3 = 120 BP. One use per battle.
+
+[GOLDENVEIL]
+Name         = Golden Veil
+Type         = PSYCHIC
+Category     = Special
+Power        = 90
+Accuracy     = 100
+TotalPP      = 10
+Target       = NearFoe
+Priority     = 0
+FunctionCode = GoldenVeilAttack
+Flags        =
+Description  = A surge of Gilded energy. Sets Gilded Ground terrain for 5 turns. Aureveil signature.
+
+[STONEDEPTH]
+Name         = Stone Depth
+Type         = GHOST
+Category     = Special
+Power        = 90
+Accuracy     = 100
+TotalPP      = 10
+Target       = NearFoe
+Priority     = 0
+FunctionCode = StoneDepthAttack
+Flags        =
+Description  = A pulse from deep underground. Sets Deep Veil terrain for 5 turns. Vaundral signature.
+
+[VEILSTRIKE]
+Name         = Veilstrike
+Type         = GHOST
+Category     = Physical
+Power        = 85
+Accuracy     = 100
+TotalPP      = 15
+Target       = NearFoe
+Priority     = 0
+FunctionCode = VeilstrikeAttack
+Flags        = Contact
+Description  = A blow channelling Underveil energy. Applies the Veil Seep status to the target. Veil Form exclusive.
+
+[ROOTPULSE]
+Name         = Rootpulse
+Type         = GROUND
+Category     = Special
+Power        = 80
+Accuracy     = 100
+TotalPP      = 10
+Target       = NearFoe
+Priority     = 0
+FunctionCode = RootpulseAttack
+Flags        =
+Description  = A tremor from the Root Vein. Power rises to 130 BP while Deep Veil terrain is active.
+
+[MASKSHIFT]
+Name         = Mask Shift
+Type         = NORMAL
+Category     = Status
+Power        = 0
+Accuracy     = 0
+TotalPP      = 5
+Target       = Self
+Priority     = 0
+FunctionCode = MaskShiftUse
+Flags        =
+Description  = The user swaps its held Mask for any Mask in the bag without using a turn. Post-game NPC reward.
+
+[GILDEDBURST]
+Name         = Gilded Burst
+Type         = FAIRY
+Category     = Special
+Power        = 75
+Accuracy     = 100
+TotalPP      = 15
+Target       = AllNearFoes
+Priority     = 0
+FunctionCode = GildedBurstAttack
+Flags        =
+Description  = A burst of Gilded mineral energy. Hits all opponents. Power doubles in Gilded Ground terrain.
+
+[VEILSEEP]
+Name         = Veil Seep
+Type         = GHOST
+Category     = Status
+Power        = 0
+Accuracy     = 90
+TotalPP      = 20
+Target       = NearFoe
+Priority     = 0
+FunctionCode = VeilSeepStatus
+Flags        =
+Description  = Infects the target with Underveil energy. Applies Veil Seep status: the target's Veil Meter rises each turn.
+
+[CARNIVALFLARE]
+Name         = Carnival Flare
+Type         = FIRE
+Category     = Special
+Power        = 70
+Accuracy     = 100
+TotalPP      = 20
+Target       = NearFoe
+Priority     = 0
+FunctionCode = CarnivalFlareAttack
+Flags        =
+Description  = A showy burst of festival fire. Has a 30% chance to raise the user's Sp. Atk by one stage.
+
+[DEEPECHO]
+Name         = Deep Echo
+Type         = ROCK
+Category     = Special
+Power        = 65
+Accuracy     = 95
+TotalPP      = 15
+Target       = NearFoe
+Priority     = 0
+FunctionCode = DeepEchoAttack
+Flags        = Sound
+Description  = A sonic pulse amplified by cave walls. Ignores Substitutes. Power 1.3x in Cavern Echo arena.
+
+[ANCIENTSTAMP]
+Name         = Ancient Stamp
+Type         = GROUND
+Category     = Physical
+Power        = 80
+Accuracy     = 100
+TotalPP      = 10
+Target       = NearFoe
+Priority     = 0
+FunctionCode = AncientStampAttack
+Flags        = Contact
+Description  = Strikes with a force drawn from ancient resonance. Has a 20% chance to lower the target's Defense.
+
+[MYCELTHREAD]
+Name         = Mycel Thread
+Type         = GRASS
+Category     = Status
+Power        = 0
+Accuracy     = 100
+TotalPP      = 20
+Target       = NearFoe
+Priority     = 0
+FunctionCode = MycelThreadStatus
+Flags        =
+Description  = Binds the target in fungal threads. Traps the target and drains 1/8 HP each turn.
+
+[NODEVAULT]
+Name         = Node Vault
+Type         = STEEL
+Category     = Special
+Power        = 90
+Accuracy     = 85
+TotalPP      = 10
+Target       = NearFoe
+Priority     = 0
+FunctionCode = NodeVaultAttack
+Flags        =
+Description  = Channels ancient node energy into an attack. Never misses if the user holds a Tier 2 or Tier 3 Mask.
+
+[VAULTSMASH]
+Name         = Vault Smash
+Type         = FIGHTING
+Category     = Physical
+Power        = 100
+Accuracy     = 90
+TotalPP      = 10
+Target       = NearFoe
+Priority     = 0
+FunctionCode = VaultSmashAttack
+Flags        = Contact
+Description  = A powerful underground slam. Ignores the target's Defense boosts.
